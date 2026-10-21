@@ -3,7 +3,7 @@
 **Équipe** : Bradley Fosu, Félix Lévesque
 **Thème** : La création du Green Lantern Corp
 **Brainstorm FigJam** : https://www.figma.com/board/hROK2SYMKJxDjwXYth5wpm/Untitled?node-id=0-1&t=9mr7ji5ffpatXR7E-1
-**Storyboard Figma** : [lien]
+**Storyboard Figma** : https://www.figma.com/design/dvIPrbd6sXCeAuKpRsP0Xg/Storyboard_projet_scroll_felix_bradley?node-id=0-1&p=f&t=ht9SEZ86SrJIaETV-0
 
 ## 1. Le concept
 
@@ -93,7 +93,7 @@ Médias animables choisis :
 
 ## 9. Le calendrier de l'équipe (jusqu'au prototype du 13 nov.)
 
-| Semaine | [Prénom] | [Prénom] |
+| Semaine | Félix | Bradley |
 |---|---|---|
 | 23 oct. | | |
 | 28 oct. | | |
