@@ -91,14 +91,19 @@ Médias animables choisis :
 - **Hébergement** : [...]
 - **Autres** (Anime.js, Chart.js, etc., s'il y a lieu) : [...]
 
-## 9. Le calendrier de l'équipe (jusqu'au prototype du 13 nov.)
+## 9. Vos prochaines étapes (d'ici le mer. 28 oct.)
 
-| Semaine | Félix | Bradley |
-|---|---|---|
-| 23 oct. | | |
-| 28 oct. | | |
-| 4 nov. | | |
-| 11 nov. | | |
+Ce que chacun aura fait d'ici le cours du mer. 28 oct. : 2 ou 3 lignes par personne, sans code. Ex. trouver ou produire les images sources de ses chapitres, commencer à préparer son média animable, écrire le texte d'un chapitre.
+
+**[Bradley]**
+
+- [...]
+- [...]
+
+**[Félix]**
+
+- [...]
+- [...]
 
 ## 10. Les risques et le plan B
 
