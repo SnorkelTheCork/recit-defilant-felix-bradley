@@ -97,13 +97,13 @@ Ce que chacun aura fait d'ici le cours du mer. 28 oct. : 2 ou 3 lignes par perso
 
 **[Bradley]**
 
-- [...]
-- [...]
+- Storyboard
+- Inventaire
 
 **[Félix]**
 
-- [...]
-- [...]
+- JSON
+- API
 
 ## 10. Les risques et le plan B
 
