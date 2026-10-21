@@ -36,10 +36,10 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 
 | Élément | Responsable | Ce que ça comprend |
 |---|---|---|
-| Chapitres [numéros] | [Prénom] | Contenu, intégration, animations |
-| Chapitres [numéros] | [Prénom] | Contenu, intégration, animations |
-| Média animable 1 : [format] | [Prénom] | Préparation et intégration |
-| Média animable 2 : [format] | [Prénom] | Préparation et intégration |
+| Chapitres [numéros] | Bradley | Contenu, intégration, animations |
+| Chapitres [numéros] | [Félix | Contenu, intégration, animations |
+| Média animable 1 : [format] | Bradley | Préparation et intégration |
+| Média animable 2 : [format] | Félix | Préparation et intégration |
 | Composant Vue : [navigateur de chapitres ou barre de progression] | [Prénom] | |
 | *Fetch* externe et dataviz | [Prénom] | |
 | Chargement des chapitres (JSON) | [Prénom] | |
