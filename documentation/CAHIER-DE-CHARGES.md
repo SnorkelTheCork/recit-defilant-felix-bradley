@@ -102,4 +102,4 @@ Médias animables choisis :
 
 ## 10. Les risques et le plan B
 
-[2 ou 3 risques, et ce que vous couperez ou simplifierez si le temps manque. Ex. « Si la spritesheet prend trop de temps, on réduit à 8 images. »]
+Si nous n'avons pas le temps de faire les 8 chapitres, nous supprimerons les chapitres #1 et #3.
