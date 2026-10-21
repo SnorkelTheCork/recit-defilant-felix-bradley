@@ -7,7 +7,7 @@
 
 ## 1. Le concept
 
-[En 3 à 5 phrases : de quoi parle votre récit, quelle émotion ou quelle idée le visiteur doit retenir, et à qui il s'adresse.]
+Il s’agit de la création du Corps des Green Lantern et de son fonctionnement. Le visiteur pourra en apprendre davantage à ce sujet. Le récit s’adresse à ceux qui ne connaissent rien aux Green Lantern.
 
 **En une phrase** : La Création du Green Lantern Corp dans le monde de DC comics.
 
