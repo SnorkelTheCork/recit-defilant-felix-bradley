@@ -1,7 +1,7 @@
 # Cahier de charges : [Titre du récit]
 
 **Équipe** : Bradley Fosu, Félix Lévesque
-**Thème** : [une cause / un mini-documentaire / une vitrine / un explicatif / une fiction]
+**Thème** : La création du Green Lantern Corp
 **Brainstorm FigJam** : https://www.figma.com/board/hROK2SYMKJxDjwXYth5wpm/Untitled?node-id=0-1&t=9mr7ji5ffpatXR7E-1
 **Storyboard Figma** : [lien]
 
@@ -9,7 +9,7 @@
 
 [En 3 à 5 phrases : de quoi parle votre récit, quelle émotion ou quelle idée le visiteur doit retenir, et à qui il s'adresse.]
 
-**En une phrase** : [votre récit résumé en une seule phrase]
+**En une phrase** : La Création du Green Lantern Corp dans le monde de DC comics.
 
 ## 2. Le storyboard
 
@@ -68,7 +68,7 @@ L'API sera choisie au cours du mer. 11 nov. Pour l'instant, décrivez l'idée.
 
 - **Chapitre** : [numéro]
 - **Genre de données souhaitées** : nombre de planètes habitables dans l'univers, population de la Terre
-- **Ce qu'elles racontent dans le récit** : nombre de planètes protégées par le Green Lantern corp, nombre d'humains protégés par le Green Lanterns corp
+- **Ce qu'elles racontent dans le récit** : nombre de planètes protégées par le Green Lantern corp, nombre d'humains protégés par le Green Lantern corp
 - **Pistes d'API, si vous en avez trouvé** : [facultatif]
 
 ## 7. L'inventaire des médias
