@@ -52,10 +52,12 @@ Un exemple d'objet chapitre, tel qu'il sera dans votre fichier JSON :
 ```json
 {
   "id": 1,
-  "titre": "La forêt s'éveille",
+  "titre": "...",
   "texte": "...",
   "medias": [
-    { "type": "image", "src": "assets/images/foret-fond.webp", "alt": "..." }
+    { "type": "image", "src": "assets/images/image.webp", "alt": "..." },
+    { "type": "image", "src": "assets/images/image.webp", "alt": "..." },
+    { "type": "image", "src": "assets/images/image.webp", "alt": "..." }
   ]
 }
 ```
@@ -69,7 +71,7 @@ L'API sera choisie au cours du mer. 11 nov. Pour l'instant, décrivez l'idée.
 - **Chapitre** : [numéro]
 - **Genre de données souhaitées** : nombre de planètes habitables dans l'univers, population de la Terre
 - **Ce qu'elles racontent dans le récit** : nombre de planètes protégées par le Green Lantern corp, nombre d'humains protégés par le Green Lantern corp
-- **Pistes d'API, si vous en avez trouvé** : [facultatif]
+- **Pistes d'API, si vous en avez trouvé** : arcsecond.io
 
 ## 7. L'inventaire des médias
 
