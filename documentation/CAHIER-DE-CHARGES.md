@@ -1,4 +1,4 @@
-# Cahier de charges : [Titre du récit]
+# Cahier de charges : Contes émeraude 
 
 **Équipe** : Bradley Fosu, Félix Lévesque
 **Thème** : La création du Green Lantern Corp
@@ -13,7 +13,7 @@ Il s’agit de la création du Corps des Green Lantern et de son fonctionnement.
 
 ## 2. Le storyboard
 
-[Le lien Figma, et 2 ou 3 phrases sur le déroulement général : comment le récit commence, où est le point culminant, comment il se termine.]
+Le récit commence avec la façon dont les Gardiens ont créé le premier anneau, ce qui mène à la création du premier Green Lantern. Après quelques explications sur le fonctionnement du Green Lantern Corps, cela termine par une invitation à les rejoindre. https://www.figma.com/design/dvIPrbd6sXCeAuKpRsP0Xg/Storyboard_projet_scroll_felix_bradley?node-id=0-1&p=f&t=ht9SEZ86SrJIaETV-0
 
 ## 3. Les chapitres
 
@@ -21,14 +21,14 @@ Il s’agit de la création du Corps des Green Lantern et de son fonctionnement.
 
 | # | Titre | Ce que le chapitre raconte | Animation signature | Technique | Médias | Responsable |
 |---|---|---|---|---|---|---|
-| 1 | La planète émeraude. | Tout d’abord, on nous montre la planète Oa, la planète principale des Green Lanterns. | [Ex. Parallaxe des arbres au défilement] | [CSS au défilement] | [Ex. Image en calques, 3 plans] | [Prénom] |
-| 2 | Première lumière. | Nous voyons les Gardiens exploiter la lumière verte. | | | | |
-| 3 | Appel à l’action. | Nous voyons les anneaux de Green Lantern parcourir l’univers à la recherche de candidats. | | | | |
-| 4 | Le Jour le plus lumineux. | On voit quelqu’un enfiler l’anneau et devenir un Green Lantern. | | | | |
-| 5 | Servir et protéger. | On apprend combien il y a de Green Lanterns, combien il existe de secteurs et combien de planètes ils doivent protéger. | | | | |
-| 6 | Feu vert. | Nous découvrons quels pouvoirs possède un Green Lantern et comment il les utilise. | | | | |
-| 7 | La Nuit la plus noire. | Nous en apprenons davantage sur les ennemis du Corps des Green Lantern et sur les prophéties dangereuses. | | | | |
-| 8 | La lumière de Green Lantern. | Enfin, nous découvrons les différents membres du Corps, ainsi qu’une invitation à les rejoindre. | | | | |
+| 1 | La planète émeraude. | Tout d’abord, on nous montre la planète Oa, la planète principale des Green Lanterns. | [Ex. Parallaxe des arbres au défilement] | [CSS au défilement] | [Ex. Image en calques, 3 plans] | Félix |
+| 2 | Première lumière. | Nous voyons les Gardiens exploiter la lumière verte. | | | | Bradley |
+| 3 | Appel à l’action. | Nous voyons les anneaux de Green Lantern parcourir l’univers à la recherche de candidats. | | | | Félix |
+| 4 | Le Jour le plus lumineux. | On voit quelqu’un enfiler l’anneau et devenir un Green Lantern. | | | | Bradley |
+| 5 | Servir et protéger. | On apprend combien il y a de Green Lanterns, combien il existe de secteurs et combien de planètes ils doivent protéger. | | | | Félix |
+| 6 | Feu vert. | Nous découvrons quels pouvoirs possède un Green Lantern et comment il les utilise. | | | | Bradley |
+| 7 | La Nuit la plus noire. | Nous en apprenons davantage sur les ennemis du Corps des Green Lantern et sur les prophéties dangereuses. | | | | Bradley |
+| 8 | La lumière de Green Lantern. | Enfin, nous découvrons les différents membres du Corps, ainsi qu’une invitation à les rejoindre. | | | | Bradley |
 
 Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, IntersectionObserver) apparaît au moins une fois.
 
@@ -36,14 +36,14 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 
 | Élément | Responsable | Ce que ça comprend |
 |---|---|---|
-| Chapitres [numéros] | Bradley | Contenu, intégration, animations |
-| Chapitres [numéros] | Félix | Contenu, intégration, animations |
+| Chapitres 2, 4, 6, 7, 8 | Bradley | Contenu, intégration, animations |
+| Chapitres 1, 3, 5 | Félix | Contenu, intégration, animations |
 | Média animable 1 : [format] | Bradley | Préparation et intégration |
 | Média animable 2 : [format] | Félix | Préparation et intégration |
 | Composant Vue : barre de progression | Bradley | |
-| *Fetch* externe et dataviz | [Prénom] | |
+| *Fetch* externe et dataviz | Félix | |
 | Chargement des chapitres (JSON) | Félix | |
-| Structure commune (HTML, CSS de base, mise en page) | [Ensemble ou Prénom] | |
+| Structure commune (HTML, CSS de base, mise en page) | Ensemble | |
 
 ## 5. Le modèle de données
 
@@ -62,13 +62,12 @@ Un exemple d'objet chapitre, tel qu'il sera dans votre fichier JSON :
 }
 ```
 
-[Ajoutez ou retirez des propriétés selon vos besoins, et expliquez en 1 ou 2 phrases vos choix.]
 
 ## 6. La dataviz
 
 L'API sera choisie au cours du mer. 11 nov. Pour l'instant, décrivez l'idée.
 
-- **Chapitre** : [numéro]
+- **Chapitre** : 5
 - **Genre de données souhaitées** : nombre de planètes habitables dans l'univers, population de la Terre
 - **Ce qu'elles racontent dans le récit** : nombre de planètes protégées par le Green Lantern corp, nombre d'humains protégés par le Green Lantern corp
 - **Pistes d'API, si vous en avez trouvé** : arcsecond.io
@@ -77,12 +76,12 @@ L'API sera choisie au cours du mer. 11 nov. Pour l'instant, décrivez l'idée.
 
 | Média | Chapitre | Source (produit, banque, IA) | Format | Responsable |
 |---|---|---|---|---|
-| | | | | |
+| | Tous | Produit, banque | PNG, JPG | Bradley |
 
 Médias animables choisis :
 
-- [Prénom] : [image en calques / spritesheet / SVG préparé pour GSAP], pour le chapitre [numéro]
-- [Prénom] : [image en calques / spritesheet / SVG préparé pour GSAP], pour le chapitre [numéro]
+- Bradley : [image en calques / spritesheet / SVG préparé pour GSAP], pour le chapitre [numéro]
+- Félix : [image en calques / spritesheet / SVG préparé pour GSAP], pour le chapitre [numéro]
 
 ## 8. Les choix technologiques
 
