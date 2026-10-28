@@ -2,3 +2,22 @@
 - Parallax: donner un effet de 3d et de profondeur
 - Pin: épingler un chapitre pour le lire pendant que le background défile
 - path SVG: avoir de animations plus fluides qui suivent des courbes
+
+## lien Figjam
+https://www.figma.com/board/hROK2SYMKJxDjwXYth5wpm/Untitled?node-id=0-1&t=gRIVQjrXyKMCFucb-0
+
+## Questions
+### Qu'est-ce que j'ai accompli depuis le dernier bloc?
+J'ai trouvé un API que l'on pourrait utiliser, j'ai planifié à quoi pourrait ressembler la structure du JSON.
+
+### Quelle a été ma principale difficulté et comment je l'ai surmontée?
+Trouver une idée pour le concept et les animations du site. Je suis allé voir des sites de scrollytelling pour de l'inspiration.
+
+### Qu'est-ce que j'ai appris que je ne savais pas avant?
+J'ai appris comment fonctionnes les APIs publiques.
+
+### Quelle est ma prochaine étape concrète?
+Commencer à construire le site.
+
+### Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
+Je n'ai pas utilisé de IA.
