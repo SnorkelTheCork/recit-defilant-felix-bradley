@@ -1,15 +1,15 @@
 # Cahier de charges : Contes émeraude 
 
 **Équipe** : Bradley Fosu, Félix Lévesque
-**Thème** : La création du Green Lantern Corp
+**Thème** : L’origine de Green Lantern
 **Brainstorm FigJam** : https://www.figma.com/board/hROK2SYMKJxDjwXYth5wpm/Untitled?node-id=0-1&t=9mr7ji5ffpatXR7E-1
 **Storyboard Figma** : https://www.figma.com/design/dvIPrbd6sXCeAuKpRsP0Xg/Storyboard_projet_scroll_felix_bradley?node-id=0-1&p=f&t=ht9SEZ86SrJIaETV-0
 
 ## 1. Le concept
 
-Il s’agit de la création du Corps des Green Lantern et de son fonctionnement. Le visiteur pourra en apprendre davantage à ce sujet. Le récit s’adresse à ceux qui ne connaissent rien aux Green Lantern.
+Il s’agit de l’origine de Green Lantern et du fonctionnement du Green Lantern Corps. Le visiteur pourra en apprendre davantage à ce sujet. Le récit s’adresse à ceux qui ne connaissent rien sur Green Lantern.
 
-**En une phrase** : La Création du Green Lantern Corp dans le monde de DC comics.
+**En une phrase** : L’origine de Green Lantern dans le monde de DC comics.
 
 ## 2. Le storyboard
 
