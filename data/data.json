@@ -1,0 +1,106 @@
+[
+{
+  "id": "chapitre01",
+  "numero": 1,
+  "titre": "-",
+  "responsable": "-",
+  "texte": ["Premier paragraphe...", "Deuxième paragraphe..."],
+  "contenu": {
+    "images": [
+      {},
+      {}
+    ]
+  }
+},
+{
+  "id": "chapitre02",
+  "numero": 2,
+  "titre": "-",
+  "responsable": "-",
+  "texte": ["Premier paragraphe...", "Deuxième paragraphe..."],
+  "contenu": {
+    "images": [
+      {},
+      {}
+    ]
+  }
+},
+{
+  "id": "chapitre03",
+  "numero": 3,
+  "titre": "-",
+  "responsable": "-",
+  "texte": ["Premier paragraphe...", "Deuxième paragraphe..."],
+  "contenu": {
+    "images": [
+      {},
+      {}
+    ]
+  }
+},
+{
+  "id": "chapitre04",
+  "numero": 4,
+  "titre": "-",
+  "responsable": "-",
+  "texte": ["Premier paragraphe...", "Deuxième paragraphe..."],
+  "contenu": {
+    "images": [
+      {},
+      {}
+    ]
+  }
+},
+{
+  "id": "chapitre05",
+  "numero": 5,
+  "titre": "-",
+  "responsable": "-",
+  "texte": ["Premier paragraphe...", "Deuxième paragraphe..."],
+  "contenu": {
+    "images": [
+      {},
+      {}
+    ]
+  }
+},
+{
+  "id": "chapitre06",
+  "numero": 6,
+  "titre": "-",
+  "responsable": "-",
+  "texte": ["Premier paragraphe...", "Deuxième paragraphe..."],
+  "contenu": {
+    "images": [
+      {},
+      {}
+    ]
+  }
+},
+{
+  "id": "chapitre07",
+  "numero": 7,
+  "titre": "-",
+  "responsable": "-",
+  "texte": ["Premier paragraphe...", "Deuxième paragraphe..."],
+  "contenu": {
+    "images": [
+      {},
+      {}
+    ]
+  }
+},
+{
+  "id": "chapitre08",
+  "numero": 8,
+  "titre": "-",
+  "responsable": "-",
+  "texte": ["Premier paragraphe...", "Deuxième paragraphe..."],
+  "contenu": {
+    "images": [
+      {},
+      {}
+    ]
+  }
+}
+]
