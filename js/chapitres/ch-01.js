@@ -1,11 +1,11 @@
-// js/chapitres/ch-03.js
-// Chapitre 3 : responsable, Prénom
+// js/chapitres/ch-01.js
+// Chapitre 1 : responsable, Prénom
 
 // Appelée par main.js pendant la construction de la section.
 // Retourne le HTML du média de ce chapitre.
 export function createMedia(chapter) {
   // Vos données : chapter.contenu (ex. chapter.contenu.sprite)
-  return `<div class=""></div>`;
+  return `<section></section>`;
 }
 
 // Appelée par main.js, une fois tout le HTML dans la page.
