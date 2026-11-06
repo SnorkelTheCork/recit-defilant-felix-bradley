@@ -44,6 +44,9 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 | *Fetch* externe et dataviz | Félix | |
 | Chargement des chapitres (JSON) | Félix | |
 | Structure commune (HTML, CSS de base, mise en page) | Ensemble | |
+| Extension GSAP : SplitText, chapitres 1-8 | Bradley, Félix | L'effet et son intégration |
+| Extension GSAP : DrawSVG, chapitre 8 | Bradley | L'effet et son intégration |
+| Extension GSAP : ScrollTo, chapitres 1-8 | Bradley, Félix | L'effet et son intégration |
 
 ## 5. Le modèle de données
 
