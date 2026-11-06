@@ -36,8 +36,8 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 
 | Élément | Responsable | Ce que ça comprend |
 |---|---|---|
-| Chapitres 2, 4, 6, 7, 8 | Bradley | Contenu, intégration, animations |
-| Chapitres 1, 3, 5 | Félix | Contenu, intégration, animations |
+| Chapitres 2, 4, 6, 8 | Bradley | Contenu, intégration, animations |
+| Chapitres 1, 3, 5, 7 | Félix | Contenu, intégration, animations |
 | Média animable 1 : [format] | Bradley | Préparation et intégration |
 | Média animable 2 : [format] | Félix | Préparation et intégration |
 | Composant Vue : barre de progression | Bradley | |
