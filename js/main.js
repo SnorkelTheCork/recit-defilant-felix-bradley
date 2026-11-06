@@ -9,7 +9,7 @@ import * as ch07 from "./chapitres/ch-07.js";
 import * as ch08 from "./chapitres/ch-08.js";
 // ... un import par chapitre
 
-gsap.registerPlugin(ScrollTrigger);
+gsap.registerPlugin(ScrollTrigger, DrawSVGPlugin, SplitText);
 
 // Dans le même ordre que les sections du HTML
 const chapterModules = [ch01, ch02];
