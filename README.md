@@ -6,4 +6,6 @@ https://www.figma.com/design/dvIPrbd6sXCeAuKpRsP0Xg/Storyboard_projet_scroll_fel
 
 https://batcave.biz/38706-green-lantern-secret-origin.html#main.
 
+https://www.krea.ai/apps/edit/remove-text
+
 **Médias chapitres 01-04**: Green Lantern Secret Origin (2008)
