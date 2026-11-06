@@ -1,13 +1,31 @@
+# **Bloc 1**
 ## Qu'est-ce que j'ai accompli depuis le dernier bloc?
+On a trouvé notre thème.
 ## Quelle a été ma principale difficulté et comment je l'ai surmontée?
+De trouver un thème. On a <<brainstorm>> ensemble jusqu'a ce que nous trouvions le thème.
 ## Qu'est-ce que j'ai appris que je ne savais pas avant?
+Les types de scrollytelling.
 ## Quelle est ma prochaine étape concrète?
+Finir le storyboard.
 ## Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
+Je n'ai pas utilisé de l'IA.
 
+# **Bloc 2**
+
+## Qu'est-ce que j'ai accompli depuis le dernier bloc?
+J'ai terminé le storyboard.
+## Quelle a été ma principale difficulté et comment je l'ai surmontée?
+Le storyboard V1 n'était pas bon. J'ai suivi les règles pour faire un bon V2.
+## Qu'est-ce que j'ai appris que je ne savais pas avant?
+Les animations GSAP.
+## Quelle est ma prochaine étape concrète?
+De commencer ma première chapitre.
+## Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
+Je n'ai pas utilisé de l'IA.
 
 # Techniques: Pin et Composant Vue.
 J'aimerais utiliser le Pin pour ajouter des effets à des images et le Composant Vue pour aider les lecteurs à se repèrer.
 
-# Inspiration: The Bear and his Scarf.
+# Inspiration: The Boat.
 
 https://www.figma.com/board/hROK2SYMKJxDjwXYth5wpm/Untitled?node-id=0-1&t=9mr7ji5ffpatXR7E-1
