@@ -12,7 +12,7 @@ import * as ch08 from "./chapitres/ch-08.js";
 gsap.registerPlugin(ScrollTrigger, DrawSVGPlugin, SplitText);
 
 // Dans le même ordre que les sections du HTML
-const chapterModules = [ch01, ch02];
+const chapterModules = [ch01, ch02, ch03, ch04, ch05, ch06, ch07, ch08];
 
 const sections = document.querySelectorAll(".chapitre");
 
