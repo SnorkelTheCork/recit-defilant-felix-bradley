@@ -1,5 +1,5 @@
-// js/chapitres/ch-03.js
-// Chapitre 3 : responsable, Prénom
+// js/chapitres/ch-05.js
+// Chapitre 5 : responsable, Félix
 
 // Appelée par main.js pendant la construction de la section.
 // Retourne le HTML du média de ce chapitre.
