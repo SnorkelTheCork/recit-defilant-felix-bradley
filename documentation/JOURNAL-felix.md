@@ -22,7 +22,7 @@ Commencer à construire le site.
 ### Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
 Je n'ai pas utilisé de IA.
 
-##Questions bloc 2
+## Questions bloc 2
 ### Qu'est-ce que j'ai accompli depuis le dernier bloc?
 J'ai travaillé sur l'arborescence du projet.
 
