@@ -3,8 +3,6 @@
 
 // Appelée par main.js pendant la construction de la section.
 // Retourne le HTML du média de ce chapitre.
-gsap.registerPlugin(ScrollTrigger);
-
 export function createMedia(chapter) {
   // Vos données : chapter.contenu (ex. chapter.contenu.sprite)
   return `<section></section>`;
@@ -37,6 +35,18 @@ export function animate(section, chapter) {
     },
   });
 
+  // frame 6 à 8
+  gsap.from(".ch1-p3", {
+    x: -50,
+    opacity: 0,
+    duration: 0.5,
+    scrollTrigger: {
+      trigger: ".ch1-p3",
+      start: "top 30%",
+      markers: false,
+    },
+  });
+
   // frame 9 et 10
   gsap.from(".ch1-p4-frame1", {
     y: 50,
@@ -52,10 +62,9 @@ export function animate(section, chapter) {
     y: 50,
     opacity: 0,
     duration: 0.5,
-    delay: 0.5,
     scrollTrigger: {
       trigger: ".ch1-p4-frame2",
-      start: "top 40%",
+      start: "top 35%",
       markers: false,
     },
   });
