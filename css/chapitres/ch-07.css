@@ -1,0 +1,13 @@
+#ch07 {
+    height: auto;
+    margin: auto;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.ch7-frame {
+    width: 60vw;
+    margin: 20px;
+}
