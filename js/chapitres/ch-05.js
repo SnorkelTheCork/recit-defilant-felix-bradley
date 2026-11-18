@@ -11,7 +11,26 @@ export function createMedia(chapter) {
 // Appelée par main.js, une fois tout le HTML dans la page.
 // section : l'élément <section> de ce chapitre.
 export function animate(section, chapter) {
-  // Vos animations ici : IntersectionObserver, GSAP...
+  gsap.from(".ch5-1", {
+    y: 50,
+    opacity: 0,
+    duration: 1.5,
+    scrollTrigger: {
+      trigger: ".ch5-1",
+      start: "top 40%",
+      markers: false,
+    },
+  });
+  gsap.from(".ch5-2", {
+    y: 50,
+    opacity: 0,
+    duration: 1.5,
+    scrollTrigger: {
+      trigger: ".ch5-2",
+      start: "top 40%",
+      markers: false,
+    },
+  });
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
 }
