@@ -1,3 +1,83 @@
 #ch01 {
-    height: 100px;
+    height: auto;
+    margin: auto;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.ch1-p1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.ch1-p1-frame {
+    width: 100%;
+    margin: 20px;
+}
+
+.ch1-p2-frame1 {
+    width: 100vw;
+}
+
+.ch1-p2-frame2 {
+    width: 80vw;
+    margin-top: 20px;
+}
+
+.ch1-p3 {
+    display: flex;
+    justify-content: space-around;
+}
+
+.ch1-p3-frame {
+    margin: 20px;
+    width: 30vw;
+}
+
+.ch1-p4 {
+    display: flex;
+    justify-content: space-around;
+}
+
+.ch1-p4-frame1 {
+    margin: 20px;
+    width: 20vw;
+}
+
+.ch1-p4-frame2 {
+    margin: 20px;
+    width: 30vw;
+}
+
+.ch1-p5 {
+    display: flex;
+    justify-content: space-around;
+}
+
+.ch1-p5-frame {
+    margin: 20px;
+    width: 40vw;
+}
+
+.ch1-p6 {
+    display: flex;
+    justify-content: space-around;
+}
+
+.ch1-p6-frame {
+    margin: 20px;
+    width: 35vw;
+}
+
+.ch1-p7-frame1 {
+    margin: auto;
+    width: 60vw;
+}
+
+.ch1-p7-frame2 {
+    margin-top: 20px;
+    width: 100vw;
 }

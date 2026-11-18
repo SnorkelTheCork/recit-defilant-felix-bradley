@@ -13,13 +13,10 @@ export function createMedia(chapter) {
 export function animate(section, chapter) {
   gsap.fromTo("#ch01", 
     {
-      backgroundColor: "#ffffff",
+      
     },
     {
-      backgroundColor: "#505050",
-      duration: 2,
-      repeat: -1,
-      yoyo: true,
+      
     }
   )
   // Vos animations ici : IntersectionObserver, GSAP...
