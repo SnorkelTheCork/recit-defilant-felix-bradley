@@ -6,7 +6,7 @@
 ## lien Figjam
 https://www.figma.com/board/hROK2SYMKJxDjwXYth5wpm/Untitled?node-id=0-1&t=gRIVQjrXyKMCFucb-0
 
-## Questions
+## Questions bloc 1
 ### Qu'est-ce que j'ai accompli depuis le dernier bloc?
 J'ai trouvé un API que l'on pourrait utiliser, j'ai planifié à quoi pourrait ressembler la structure du JSON.
 
@@ -18,6 +18,22 @@ J'ai appris comment fonctionnes les APIs publiques.
 
 ### Quelle est ma prochaine étape concrète?
 Commencer à construire le site.
+
+### Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
+Je n'ai pas utilisé de IA.
+
+## Questions bloc 2
+### Qu'est-ce que j'ai accompli depuis le dernier bloc?
+J'ai travaillé sur l'arborescence du projet.
+
+### Quelle a été ma principale difficulté et comment je l'ai surmontée?
+Lier toutes les fonctions java script et le json.
+
+### Qu'est-ce que j'ai appris que je ne savais pas avant?
+J'ai appris à utiliser gsap.
+
+### Quelle est ma prochaine étape concrète?
+Commencer à intégrer du contenu et des animations.
 
 ### Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
 Je n'ai pas utilisé de IA.
