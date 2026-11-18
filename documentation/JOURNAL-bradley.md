@@ -23,6 +23,19 @@ De commencer ma première chapitre.
 ## Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
 Je n'ai pas utilisé de l'IA.
 
+# **Bloc 3**
+
+## Qu'est-ce que j'ai accompli depuis le dernier bloc?
+J'ai terminé les versions V1 de mes chapitres.
+## Quelle a été ma principale difficulté et comment je l'ai surmontée?
+L’outil Suppression ne fonctionnait pas bien dans Photoshop. J’ai fermé Photoshop, attendu quelques heures et j'ai recommencé.
+## Qu'est-ce que j'ai appris que je ne savais pas avant?
+Comment effacer des parties d’images dans Photoshop.
+## Quelle est ma prochaine étape concrète?
+D'animer mes médias.
+## Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
+J'ai utilisé de l'IA pour enlever les bulles de textes des médias et pour traduire les textes anglais en français.
+
 # Techniques: Pin et Composant Vue.
 J'aimerais utiliser le Pin pour ajouter des effets à des images et le Composant Vue pour aider les lecteurs à se repèrer.
 

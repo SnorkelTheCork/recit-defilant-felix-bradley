@@ -14,7 +14,7 @@ export function animate(section, chapter) {
   // Vos animations ici : IntersectionObserver, GSAP...
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
-  gsap.to(".panel__1", {
+  gsap.to(".panel_2__1", {
     x: "90vw",
     duration: 2,
     rotation: 90,
