@@ -19,3 +19,6 @@ const sections = document.querySelectorAll(".chapitre");
 sections.forEach((section, index) => {
   chapterModules[index].animate(section);
 });
+
+import { createProgressBar } from "./progression.js";
+createProgressBar();
