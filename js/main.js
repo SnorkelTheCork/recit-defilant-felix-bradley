@@ -34,15 +34,22 @@ createNavigation(chaptersArr);
 // chapitres json
 async function  loadChapters() {
   const response = await fetch('data/data.json');
-  const projects = await response.json();
-  return projects;
+  const chapitres = await response.json();
+  return chapitres;
 }
 
 async function init() {
-  const projects = await loadChapters();
-  console.log(projects);
+  const chapitres = await loadChapters();
+  console.log(chapitres);
+  chapitres.forEach((chapitre) => {
+    console.log(chapitre.titre);
+  });
 }
 
 init();
 
 console.table()
+
+function createChapter(chapter) {
+
+}
