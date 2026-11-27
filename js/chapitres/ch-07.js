@@ -4,8 +4,14 @@
 // Appelée par main.js pendant la construction de la section.
 // Retourne le HTML du média de ce chapitre.
 export function createMedia(chapter) {
-  // Vos données : chapter.contenu (ex. chapter.contenu.sprite)
-  return `<div class=""></div>`;
+  return `
+   <img class="ch7-frame ch7-1" src="assets/images/ch-07/ch07-1.webp">
+    <img class="ch7-frame ch7-2" src="assets/images/ch-07/ch07-2.webp">
+    <img class="ch7-frame ch7-3" src="assets/images/ch-07/ch07-3.webp">
+    <img class="ch7-frame ch7-4" src="assets/images/ch-07/ch07-4.webp">
+    <img class="ch7-frame ch7-5" src="assets/images/ch-07/ch07-5.webp">
+    <img class="ch7-frame ch7-6" src="assets/images/ch-07/ch07-6.webp">
+  `;
 }
 
 // Appelée par main.js, une fois tout le HTML dans la page.

@@ -1,6 +1,6 @@
 [
 {
-  "id": "chapitre01",
+  "id": "ch01",
   "numero": 1,
   "titre": "Vol d'essai",
   "responsable": "Félix",
@@ -23,11 +23,15 @@
       "assets/images/ch-01/ch01-14.webp",
       "assets/images/ch-01/ch01-15.webp",
       "assets/images/ch-01/ch01-16.webp"
+    ],
+    "text" : [
+      "",
+      ""
     ]
   }
 },
 {
-  "id": "chapitre02",
+  "id": "ch02",
   "numero": 2,
   "titre": "Comme lui",
   "responsable": "Bradley",
@@ -45,11 +49,15 @@
       "assets/images/ch-02/ch02_09.webp",
       "assets/images/ch-02/ch02_10.webp",
       "assets/images/ch-02/ch02_11.webp"
+    ],
+    "text" : [
+      "",
+      ""
     ]
   }
 },
 {
-  "id": "chapitre03",
+  "id": "ch03",
   "numero": 3,
   "titre": "Passer le flambeau",
   "responsable": "Félix",
@@ -76,11 +84,15 @@
       "assets/images/ch-03/ch03-18.webp",
       "assets/images/ch-03/ch03-19.webp",
       "assets/images/ch-03/ch03-20.webp"
+    ],
+    "text" : [
+      "",
+      ""
     ]
   }
 },
 {
-  "id": "chapitre04",
+  "id": "ch04",
   "numero": 4,
   "titre": "Premier vol",
   "responsable": "Bradley",
@@ -110,11 +122,15 @@
       "assets/images/ch-04/ch04_21.webp",
       "assets/images/ch-04/ch04_22.webp",
       "assets/images/ch-04/ch04_23.webp"
+    ],
+    "text" : [
+      "",
+      ""
     ]
   }
 },
 {
-  "id": "chapitre05",
+  "id": "ch05",
   "numero": 5,
   "titre": "Servir et protéger",
   "responsable": "Félix",
@@ -123,11 +139,15 @@
     "images": [
       "assets/images/ch-05/ch05-1.webp",
       "assets/images/ch-05/ch05-2.webp"
+    ],
+    "text" : [
+      "",
+      ""
     ]
   }
 },
 {
-  "id": "chapitre06",
+  "id": "ch06",
   "numero": 6,
   "titre": "Feu vert",
   "responsable": "Bradley",
@@ -135,11 +155,15 @@
   "contenu": {
     "images": [
       "assets/images/ch-06/ch06_01.webp"
+    ],
+    "text" : [
+      "",
+      ""
     ]
   }
 },
 {
-  "id": "chapitre07",
+  "id": "ch07",
   "numero": 7,
   "titre": "La nuit la plus noire",
   "responsable": "Félix",
@@ -152,11 +176,15 @@
       "assets/images/ch-07/ch07-4.webp",
       "assets/images/ch-07/ch07-5.webp",
       "assets/images/ch-07/ch07-6.webp"
+    ],
+    "text" : [
+      "",
+      ""
     ]
   }
 },
 {
-  "id": "chapitre08",
+  "id": "ch08",
   "numero": 8,
   "titre": "La lumière du Green Lantern",
   "responsable": "Bradley",
@@ -164,6 +192,10 @@
   "contenu": {
     "images": [
       "assets/images/ch-08/ch08_01.webp"
+    ],
+    "text" : [
+      "",
+      ""
     ]
   }
 }
