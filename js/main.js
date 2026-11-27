@@ -16,9 +16,16 @@ const chapterModules = [ch01, ch02, ch03, ch04, ch05, ch06, ch07, ch08];
 
 const sections = document.querySelectorAll(".chapitre");
 
+const chaptersArr = Array.from(sections).map((section) => ({
+  id: section.id,                                  // "la-foret"
+  titre: section.querySelector("h2").textContent,  // "La forêt"
+}));
+
 sections.forEach((section, index) => {
   chapterModules[index].animate(section);
 });
 
+import { createNavigation } from "./navigation.js";
 import { createProgressBar } from "./progression.js";
 createProgressBar();
+createNavigation(chaptersArr);

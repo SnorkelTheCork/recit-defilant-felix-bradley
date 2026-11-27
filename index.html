@@ -11,9 +11,20 @@
     <div class="progression" :style="{ transform: 'scaleX(' + progress + ')' }"></div>
   </div>
 
+  <div id="navigation" v-cloak>
+    <nav class="chapitres-nav">
+      <ol>
+        <li v-for="(chapter, index) in chapters" :key="chapter.id">
+          <a :href="'#' + chapter.id" :class=" {actif: index === activeChapterIndex}" @click.prevent="goTo(chapter.id)">{{chapter.titre}}</a>
+        </li>
+      </ol>
+    </nav>
+  </div>
+
   <main id="recit">
     <!--Chapitre 1: responsable, Félix-->
     <section class="chapitre" id="ch01">
+      <h2>Origin 2</h2>
       <div class="ch1-p1">
         <img class="ch1-p1-frame" src="assets/images/ch-01/ch01-01.webp">
         <img class="ch1-p1-frame" src="assets/images/ch-01/ch01-02.webp">
@@ -87,6 +98,7 @@
 
     <!--Chapitre 3: responsable, Félix-->
     <section class="chapitre" id="ch03">
+      <h2>Origin 2</h2>
       <img class="ch3-p1" src="assets/images/ch-03/ch03-01.webp">
       <div class="ch3-p2">
         <img class="ch3-p2-frame" src="assets/images/ch-03/ch03-02.webp">
@@ -203,6 +215,7 @@
 
     <!--Chapitre 5: responsable, Félix-->
     <section class="chapitre" id="ch05">
+      <h2>Origin 2</h2>
       <img class="ch5-1" src="assets/images/ch-05/ch05-1.webp">
       <img class="ch5-2" src="assets/images/ch-05/ch05-2.webp">
     </section>
@@ -227,6 +240,7 @@
 
     <!--Chapitre 7: responsable, Félix-->
     <section class="chapitre" id="ch07">
+      <h2>Origin 2</h2>
       <img class="ch7-frame ch7-1" src="assets/images/ch-07/ch07-1.webp">
       <img class="ch7-frame ch7-2" src="assets/images/ch-07/ch07-2.webp">
       <img class="ch7-frame ch7-3" src="assets/images/ch-07/ch07-3.webp">
