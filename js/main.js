@@ -43,6 +43,9 @@ async function init() {
   console.log(chapitres);
   chapitres.forEach((chapitre) => {
     console.log(chapitre.titre);
+    const recit = document.querySelector('#recit');
+    const sections = chapitres.map(chapitre => createChapter(chapitre));
+    recit.innerHTML = sections.join("");
   });
   console.log(createChapter(chapitres[0]));
 }
