@@ -40,7 +40,8 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 | Chapitres 1, 3, 5, 7 | Félix | Contenu, intégration, animations |
 | Média animable 1 : [format] | Bradley | Préparation et intégration |
 | Média animable 2 : [format] | Félix | Préparation et intégration |
-| Composant Vue : barre de progression | Bradley | |
+| Composant Vue : barre de progression | Félix | |
+| Composant Vue : navigation de chapitres | Bradley | |
 | *Fetch* externe et dataviz | Félix | |
 | Chargement des chapitres (JSON) | Félix | |
 | Structure commune (HTML, CSS de base, mise en page) | Ensemble | |
