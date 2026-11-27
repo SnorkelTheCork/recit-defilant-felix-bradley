@@ -55,5 +55,6 @@ function createChapter(chapitre) {
   return `
   <section>
     <h2>${chapitre.titre}</h2>
-  </section>`;
+  </section>
+  `;
 }
