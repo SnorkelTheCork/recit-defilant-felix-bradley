@@ -44,12 +44,16 @@ async function init() {
   chapitres.forEach((chapitre) => {
     console.log(chapitre.titre);
   });
+  console.log(createChapter(chapitres[0]));
 }
 
 init();
 
 console.table()
 
-function createChapter(chapter) {
-
+function createChapter(chapitre) {
+  return `
+  <section>
+    <h2>${chapitre.titre}</h2>
+  </section>`;
 }
