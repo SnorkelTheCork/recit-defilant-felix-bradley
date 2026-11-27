@@ -3,9 +3,38 @@
 
 // Appelée par main.js pendant la construction de la section.
 // Retourne le HTML du média de ce chapitre.
-export function createMedia(chapter) {
-  // Vos données : chapter.contenu (ex. chapter.contenu.sprite)
-  return `<section></section>`;
+export function createMedia(chapitre) {
+  const c = chapitre.contenu;
+
+  // L'ordre du HTML = l'ordre d'empilement
+  return `
+    <div class="ch1-p1">
+      <img class="ch1-p1-frame" src="assets/images/ch-01/ch01-01.webp">
+      <img class="ch1-p1-frame" src="assets/images/ch-01/ch01-02.webp">
+      <img class="ch1-p1-frame" src="assets/images/ch-01/ch01-03.webp">
+    </div>
+    <img class="ch1-p2-frame1" src="assets/images/ch-01/ch01-04.webp">
+    <img class="ch1-p2-frame2" src="assets/images/ch-01/ch01-05.webp">
+    <div class="ch1-p3">
+      <img class="ch1-p3-frame" src="assets/images/ch-01/ch01-06.webp">
+      <img class="ch1-p3-frame" src="assets/images/ch-01/ch01-07.webp">
+      <img class="ch1-p3-frame" src="assets/images/ch-01/ch01-08.webp">
+    </div>
+    <div class="ch1-p4">
+      <img class="ch1-p4-frame1" src="assets/images/ch-01/ch01-09.webp">
+      <img class="ch1-p4-frame2" src="assets/images/ch-01/ch01-10.webp">
+    </div>
+    <div class="ch1-p5">
+      <img class="ch1-p5-frame" src="assets/images/ch-01/ch01-11.webp">
+      <img class="ch1-p5-frame" src="assets/images/ch-01/ch01-12.webp">
+    </div>
+    <div class="ch1-p6">
+      <img class="ch1-p6-frame" src="assets/images/ch-01/ch01-13.webp">
+      <img class="ch1-p6-frame" src="assets/images/ch-01/ch01-14.webp">
+    </div>
+    <img class="ch1-p7-frame1" src="assets/images/ch-01/ch01-15.webp">
+    <img class="ch1-p7-frame2" src="assets/images/ch-01/ch01-16.webp">
+  `;
 }
 
 // Appelée par main.js, une fois tout le HTML dans la page.

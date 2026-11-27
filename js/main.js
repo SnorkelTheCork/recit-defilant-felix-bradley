@@ -40,21 +40,27 @@ async function  loadChapters() {
 
 async function init() {
   const chapitres = await loadChapters();
-  console.log(chapitres);
-  chapitres.forEach((chapitre) => {
-    console.log(chapitre.titre);
-    const recit = document.querySelector('#recit');
-    const sections = chapitres.map(chapitre => createChapter(chapitre));
-    recit.innerHTML = sections.join("");
+
+  const recit = document.querySelector("#recit");
+  recit.innerHTML = chapitres
+    .map((chapitre, index) => createChapter(chapitre, chapterModules[index]))
+    .join("");
+
+  // 3. Puis, chaque chapitre anime sa propre section
+  chapitres.forEach((chapitre, index) => {
+    const section = document.getElementById(chapitre.id);
+    chapterModules[index].animate(section, chapitre);
   });
-  console.log(createChapter(chapitres[0]));
+
+  // 4. La page est complète : ScrollTrigger recalcule ses repères
+  ScrollTrigger.refresh();
 }
 
 init();
 
 console.table()
 
-function createChapter(chapitre) {
+function createChapter(chapitre, chapterModule) {
   return `
   <section>
     <h2>${chapitre.titre}</h2>
