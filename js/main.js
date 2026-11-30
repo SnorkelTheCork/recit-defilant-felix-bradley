@@ -21,10 +21,6 @@ const chaptersArr = Array.from(sections).map((section) => ({
   titre: section.querySelector("h2").textContent,
 }));
 
-sections.forEach((section, index) => {
-  chapterModules[index].animate(section);
-});
-
 // vue js
 import { createNavigation } from "./navigation.js";
 import { createProgressBar } from "./progression.js";
