@@ -3,9 +3,7 @@
 
 // Appelée par main.js pendant la construction de la section.
 // Retourne le HTML du média de ce chapitre.
-export function createMedia(chapitre) {
-  const c = chapitre.contenu;
-
+export function createMedia() {
   // L'ordre du HTML = l'ordre d'empilement
   return `
     <div class="ch1-p1">

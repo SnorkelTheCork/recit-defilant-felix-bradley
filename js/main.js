@@ -64,6 +64,7 @@ function createChapter(chapitre, chapterModule) {
   return `
   <section>
     <h2>${chapitre.titre}</h2>
+    ${chapterModule.createMedia()}
   </section>
   `;
 }
