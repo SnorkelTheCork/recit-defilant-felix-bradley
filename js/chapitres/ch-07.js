@@ -11,62 +11,62 @@ export function createMedia(chapter) {
 // Appelée par main.js, une fois tout le HTML dans la page.
 // section : l'élément <section> de ce chapitre.
 export function animate(section, chapter) {
-  gsap.from(".ch7-1", {
+  gsap.from(".ch07-red", {
     y: 50,
     opacity: 0,
     duration: 1.5,
     scrollTrigger: {
-      trigger: ".ch7-1",
+      trigger: ".ch07-red",
       start: "top 40%",
       markers: false,
     },
   });
-  gsap.from(".ch7-2", {
+  gsap.from(".ch07-orange", {
     x: -50,
     opacity: 0,
     duration: 1.5,
     scrollTrigger: {
-      trigger: ".ch7-2",
+      trigger: ".ch07-orange",
       start: "top 40%",
       markers: false,
     },
   });
-  gsap.from(".ch7-3", {
+  gsap.from(".ch07-yellow", {
     x: 50,
     opacity: 0,
     duration: 1.5,
     scrollTrigger: {
-      trigger: ".ch7-3",
+      trigger: ".ch07-yellow",
       start: "top 40%",
       markers: false,
     },
   });
-  gsap.from(".ch7-4", {
+  gsap.from(".ch07-blue", {
     x: -50,
     opacity: 0,
     duration: 1.5,
     scrollTrigger: {
-      trigger: ".ch7-4",
+      trigger: ".ch07-blue",
       start: "top 40%",
       markers: false,
     },
   });
-  gsap.from(".ch7-5", {
+  gsap.from(".ch07-indigo", {
     x: 50,
     opacity: 0,
     duration: 1.5,
     scrollTrigger: {
-      trigger: ".ch7-5",
+      trigger: ".ch07-indogo",
       start: "top 40%",
       markers: false,
     },
   });
-  gsap.from(".ch7-6", {
+  gsap.from(".ch07-violet", {
     y: 50,
     opacity: 0,
     duration: 1.5,
     scrollTrigger: {
-      trigger: ".ch7-6",
+      trigger: ".ch07-violet",
       start: "top 40%",
       markers: false,
     },
