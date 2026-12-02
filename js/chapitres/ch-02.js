@@ -14,10 +14,124 @@ export function animate(section, chapter) {
   // Vos animations ici : IntersectionObserver, GSAP...
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
-  gsap.to(".panel_2__1", {
-    x: "90vw",
+  gsap.from(".panel_2__1", {
+    y: 50,
+    opacity: 0,
+    duration: 0.5,
+    scrollTrigger: {
+      trigger: ".panel_2__1",
+      start: "top 40%",
+      markers: false
+    },
+  })
+
+  gsap.from(".panel_2__2", {
+    y: 50,
+    opacity: 0,
+    duration: 0.5,
+    scrollTrigger: {
+      trigger: ".panel_2__2",
+      start: "top 40%",
+      markers: false
+    },
+  })
+
+  gsap.from(".panel_2__3", {
+    y: 50,
+    opacity: 0,
+    duration: 0.5,
+    scrollTrigger: {
+      trigger: ".panel_2__3",
+      start: "top 40%",
+      markers: false
+    },
+  })
+
+  gsap.from(".panel_2__4", {
+    y: 50,
+    opacity: 0,
+    duration: 0.5,
+    scrollTrigger: {
+      trigger: ".panel_2__4",
+      start: "top 40%",
+      markers: false
+    },
+  })
+
+  gsap.from(".panel_2__5", {
+    y: 50,
+    opacity: 0,
+    duration: 0.5,
+    scrollTrigger: {
+      trigger: ".panel_2__5",
+      start: "top 40%",
+      markers: false
+    },
+  })
+
+  gsap.from(".panel_2__6", {
+    y: 50,
+    opacity: 0,
     duration: 2,
-    rotation: 90,
-    yoyo: true
+    scrollTrigger: {
+      trigger: ".panel_2__6",
+      start: "top 40%",
+      markers: false
+    },
+  })
+
+  gsap.from(".panel_2__7", {
+    y: 50,
+    opacity: 0,
+    duration: 2,
+    scrollTrigger: {
+      trigger: ".panel_2__7",
+      start: "top 40%",
+      markers: false
+    },
+  })
+
+  gsap.from(".panel_2__8", {
+    y: 50,
+    opacity: 0,
+    duration: 2,
+    scrollTrigger: {
+      trigger: ".panel_2__8",
+      start: "top 40%",
+      markers: false
+    },
+  })
+
+  gsap.from(".panel_2__9", {
+    y: 50,
+    opacity: 0,
+    duration: 2,
+    scrollTrigger: {
+      trigger: ".panel_2__9",
+      start: "top 40%",
+      markers: false
+    },
+  })
+
+  gsap.from(".panel_2__10", {
+    y: 50,
+    opacity: 0,
+    duration: 2,
+    scrollTrigger: {
+      trigger: ".panel_2__10",
+      start: "top 40%",
+      markers: false
+    },
+  })
+
+  gsap.from(".panel_2__11", {
+    y: 50,
+    opacity: 0,
+    duration: 2,
+    scrollTrigger: {
+      trigger: ".panel_2__11",
+      start: "top 40%",
+      markers: false
+    },
   })
 }

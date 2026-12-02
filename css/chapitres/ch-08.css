@@ -1,0 +1,19 @@
+#ch08 {
+    height: auto;
+    margin: auto;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.ch08-p1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.team {
+    width: 90vw;
+    height: 10%;
+}
