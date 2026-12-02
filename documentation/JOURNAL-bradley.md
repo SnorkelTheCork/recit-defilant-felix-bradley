@@ -36,6 +36,19 @@ D'animer mes médias.
 ## Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
 J'ai utilisé de l'IA pour enlever les bulles de textes des médias et pour traduire les textes anglais en français.
 
+# **Bloc 4**
+
+## Qu'est-ce que j'ai accompli depuis le dernier bloc?
+J'ai commencé les animations de mes chapitres.
+## Quelle a été ma principale difficulté et comment je l'ai surmontée?
+De trouver une facon de créer des bulles de texte. Je l'ai pas encore surmontée.
+## Qu'est-ce que j'ai appris que je ne savais pas avant?
+Le composant vue.
+## Quelle est ma prochaine étape concrète?
+De terminer d'animer mes médias.
+## Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
+Je n'ai pas utilisé de l'IA.
+
 # Techniques: Pin et Composant Vue.
 J'aimerais utiliser le Pin pour ajouter des effets à des images et le Composant Vue pour aider les lecteurs à se repèrer.
 
