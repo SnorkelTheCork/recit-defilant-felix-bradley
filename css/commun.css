@@ -2,3 +2,29 @@ body {
     padding: 0;
     margin: 0;
 }
+
+/* vue-js */
+
+[v-cloak] { display: none; }
+
+.progression {
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: 8px;
+  background: #08be02;
+  transform-origin: left;
+  z-index: 10;
+}
+
+.chapitres-nav {
+  position: fixed;
+  top: 50%;
+  right: 1rem;
+  transform: translateY(-50%);
+  z-index: 10;
+}
+
+.chapitres-nav a.actif {
+  font-weight: 700;
+  color: var(--accent);
+}

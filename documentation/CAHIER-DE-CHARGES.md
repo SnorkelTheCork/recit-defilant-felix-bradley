@@ -21,10 +21,10 @@ Le récit commence avec la façon dont les Gardiens ont créé le premier anneau
 
 | # | Titre | Ce que le chapitre raconte | Animation signature | Technique | Médias | Responsable |
 |---|---|---|---|---|---|---|
-| 1 | La planète émeraude. | Tout d’abord, on nous montre la planète Oa, la planète principale des Green Lanterns. | [Ex. Parallaxe des arbres au défilement] | [CSS au défilement] | [Ex. Image en calques, 3 plans] | Félix |
-| 2 | Première lumière. | Nous voyons les Gardiens exploiter la lumière verte. | | | | Bradley |
-| 3 | Appel à l’action. | Nous voyons les anneaux de Green Lantern parcourir l’univers à la recherche de candidats. | | | | Félix |
-| 4 | Le Jour le plus lumineux. | On voit quelqu’un enfiler l’anneau et devenir un Green Lantern. | | | | Bradley |
+| 1 | Vol d'essai. | Tout d’abord, on voit la mort du père de Hal Jordan. | [Ex. Parallaxe des arbres au défilement] | [CSS au défilement] | [Ex. Image en calques, 3 plans] | Félix |
+| 2 | Comme lui. | On voit Hal devenir pilote, tout comme son père. | | | | Bradley |
+| 3 | Passer le flambeau. | On découvre le crash d’Abin Sur sur Terre et sa rencontre avec Hal. | | | | Félix |
+| 4 | Premier vol. | On voit Hal accepter l’anneau et devenir un Green Lantern. | | | | Bradley |
 | 5 | Servir et protéger. | On apprend combien il y a de Green Lanterns, combien il existe de secteurs et combien de planètes ils doivent protéger. | | | | Félix |
 | 6 | Feu vert. | Nous découvrons quels pouvoirs possède un Green Lantern et comment il les utilise. | | | | Bradley |
 | 7 | La Nuit la plus noire. | Nous en apprenons davantage sur les ennemis du Corps des Green Lantern et sur les prophéties dangereuses. | | | | Bradley |
@@ -40,7 +40,8 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 | Chapitres 1, 3, 5, 7 | Félix | Contenu, intégration, animations |
 | Média animable 1 : [format] | Bradley | Préparation et intégration |
 | Média animable 2 : [format] | Félix | Préparation et intégration |
-| Composant Vue : barre de progression | Bradley | |
+| Composant Vue : barre de progression | Félix | |
+| Composant Vue : navigation de chapitres | Bradley | |
 | *Fetch* externe et dataviz | Félix | |
 | Chargement des chapitres (JSON) | Félix | |
 | Structure commune (HTML, CSS de base, mise en page) | Ensemble | |

@@ -37,3 +37,19 @@ Commencer à intégrer du contenu et des animations.
 
 ### Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
 Je n'ai pas utilisé de IA.
+
+## Questions Bloc 3
+### Qu'est-ce que j'ai accompli depuis le dernier bloc?
+J'ai fait la première version des chapitres 1, 3, 5 et 7.
+
+### Quelle a été ma principale difficulté et comment je l'ai surmontée?
+Convertir toutes les images en webp. J'ai trouvé un site pour toutes les convertir en même temps.
+
+### Qu'est-ce que j'ai appris que je ne savais pas avant?
+J'ai appris à utiliser le scrolltrigger de gsap.
+
+### Quelle est ma prochaine étape concrète?
+mettre le texte dans mes chapitres et améliorer les animations
+
+### Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
+Je n'ai pas utilisé de IA.

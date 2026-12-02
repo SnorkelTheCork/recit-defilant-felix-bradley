@@ -16,6 +16,45 @@ const chapterModules = [ch01, ch02, ch03, ch04, ch05, ch06, ch07, ch08];
 
 const sections = document.querySelectorAll(".chapitre");
 
+const chaptersArr = Array.from(sections).map((section) => ({
+  id: section.id,
+  titre: section.querySelector("h2").textContent,
+}));
+
 sections.forEach((section, index) => {
   chapterModules[index].animate(section);
 });
+
+// vue js
+import { createNavigation } from "./navigation.js";
+import { createProgressBar } from "./progression.js";
+createProgressBar();
+createNavigation(chaptersArr);
+
+// chapitres json
+async function  loadChapters() {
+  const response = await fetch('data/data.json');
+  const chapitres = await response.json();
+  return chapitres;
+}
+
+async function init() {
+  const chapitres = await loadChapters();
+  console.log(chapitres);
+  chapitres.forEach((chapitre) => {
+    console.log(chapitre.titre);
+  });
+  console.log(createChapter(chapitres[0]));
+}
+
+init();
+
+console.table()
+
+function createChapter(chapitre) {
+  return `
+  <section>
+    <h2>${chapitre.titre}</h2>
+  </section>
+  `;
+}
