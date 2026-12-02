@@ -3,6 +3,10 @@ body {
     margin: 0;
 }
 
+h2 {
+  text-align: center;
+}
+
 /* vue-js */
 
 [v-cloak] { display: none; }

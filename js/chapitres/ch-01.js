@@ -6,7 +6,7 @@
 export function createMedia(chapter) {
   // Vos données : chapter.contenu (ex. chapter.contenu.sprite)
   return `
-        <div class="ch1-p1">
+      <div class="ch1-p1">
         <div class="ch01-text-1">
           <p class="ch01-bubble-green">De quoi as-tu peur?</p>
           <p class="ch01-bubble-green">Les gens aiment me poser cette question. Quand ils le font, ils affichent ce sourire entendu, comme s'ils s'attendaient à ce que je réponde : "Rien".</p>
