@@ -14,4 +14,14 @@ export function animate(section, chapter) {
   // Vos animations ici : IntersectionObserver, GSAP...
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
+  gsap.from(".team", {
+    y: 50,
+    opacity: 0,
+    duration: 0.5,
+    scrollTrigger: {
+      trigger: ".team",
+      start: "top 40%",
+      markers: false
+    },
+  })
 }
