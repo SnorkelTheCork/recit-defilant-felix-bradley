@@ -31,6 +31,56 @@ export function animate(section, chapter) {
       markers: false,
     },
   });
+  gsap.from(".ch05-1-container-1", {
+    x: 50,
+    opacity: 0,
+    duration: 0.5,
+    scrollTrigger: {
+      trigger: ".ch05-1-container-1",
+      start: "top 40%",
+      markers: false,
+    },
+  });
+  gsap.from(".ch05-1-container-2", {
+    x: -50,
+    opacity: 0,
+    duration: 0.5,
+    scrollTrigger: {
+      trigger: ".ch05-1-container-2",
+      start: "top 90%",
+      markers: false,
+    },
+  });
+  gsap.from(".ch05-2-1", {
+    x: -50,
+    opacity: 0,
+    duration: 0.5,
+    scrollTrigger: {
+      trigger: ".ch05-2-1",
+      start: "top 40%",
+      markers: false,
+    },
+  });
+  gsap.from(".ch05-2-2", {
+    x: 50,
+    opacity: 0,
+    duration: 0.5,
+    scrollTrigger: {
+      trigger: ".ch05-2-2",
+      start: "top 50%",
+      markers: false,
+    },
+  });
+  gsap.from(".ch05-2-3", {
+    y: 50,
+    opacity: 0,
+    duration: 0.5,
+    scrollTrigger: {
+      trigger: ".ch05-2-3",
+      start: "top 60%",
+      markers: false,
+    },
+  });
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
 }

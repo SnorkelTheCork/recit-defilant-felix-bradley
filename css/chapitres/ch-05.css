@@ -10,9 +10,103 @@
 .ch5-1 {
     width: 85vw;
     margin: 20px auto;
+    padding: 30px;
+    background-image: url('../../assets/images/ch-05/ch05-1-bg.webp');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 800px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.ch05-1-container-1 {
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+}
+
+.ch05-1-container-2 {
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+}
+
+.ch05-1-title {
+    padding: 10px;
+    background-image: linear-gradient(to right, #D5DC36, #44A32C);
+    border-radius: 10px;
+    border-style: solid;
+    border-color: #CEED56;
+    border-width: 1px;
+    display: inline-block;
+    width: 200px;
+}
+
+.ch05-1-text {
+    padding: 10px;
+    margin: 0 40px;
+    background-image: linear-gradient(to right, #D5DC36, #44A32C);
+    border-radius: 10px;
+    border-style: solid;
+    border-color: #CEED56;
+    border-width: 1px;
+    display: inline-block;
+    width:fit-content;
 }
 
 .ch5-2 {
     width: 85vw;
     margin: auto;
+    padding: 30px;
+    background-image: url('../../assets/images/ch-05/ch05-2-bg.webp');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.ch05-2-1 {
+    padding: 10px;
+    margin: 10px;
+    background-image: radial-gradient(#F2F9F9, #C4E2FC);
+    border-radius: 0px;
+    border-style: solid;
+    border-color: #000000;
+    border-width: 1px;
+    display: inline-block;
+    width: 30%;
+}
+
+.ch05-2-2 {
+    padding: 10px;
+    margin: 10px;
+    background-image: radial-gradient(#F2F9F9, #C4E2FC);
+    border-radius: 0px;
+    border-style: solid;
+    border-color: #000000;
+    border-width: 1px;
+    display: inline-block;
+    width: 30%;
+}
+
+.ch05-2-3 {
+    padding: 10px;
+    margin: 10px;
+    background-image: radial-gradient(#F2F9F9, #C4E2FC);
+    border-radius: 0px;
+    border-style: solid;
+    border-color: #000000;
+    border-width: 1px;
+    display: inline-block;
+    width: 30%;
 }

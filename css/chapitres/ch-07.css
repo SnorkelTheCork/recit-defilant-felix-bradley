@@ -7,7 +7,187 @@
     align-items: center;
 }
 
-.ch7-frame {
-    width: 60vw;
-    margin: 20px;
+/* styles généraux */
+
+.ch7-1 {
+    width: 85vw;
+    margin: 20px auto;
+    padding: 30px;
+    height: 800px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.ch07-container-1 {
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+}
+
+.ch07-container-2 {
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+}
+
+.ch07-title {
+    padding: 10px;
+    display: inline-block;
+    width: 200px;
+}
+
+.ch07-text {
+    padding: 10px;
+    margin: 0 40px;
+    display: inline-block;
+    width:fit-content;
+}
+
+/* styles individuels */
+
+.ch07-red {
+    background-image: url('../../assets/images/ch-07/ch07-1-bg.webp');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #ffffff;
+}
+
+.ch07-red-title {
+    background-image: linear-gradient(to bottom, #870513, #020200);
+    border-radius: 10px;
+    border-style: solid;
+    border-color: #C00A23;
+    border-width: 1px;
+}
+
+.ch07-red-text {
+    background-image: linear-gradient(to bottom, #870513, #020200);
+    border-radius: 10px;
+    border-style: solid;
+    border-color: #C00A23;
+    border-width: 1px;
+}
+
+.ch07-orange {
+    background-image: url('../../assets/images/ch-07/ch07-2-bg.webp');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.ch07-orange-title {
+    background-image: radial-gradient(#F9F3DC, #FFD030);
+    border-radius: 10px;
+    border-style: solid;
+    border-color: #F28204;
+    border-width: 1px;
+}
+
+.ch07-orange-text {
+    background-image: radial-gradient(#F9F3DC, #FFD030);
+    border-radius: 10px;
+    border-style: solid;
+    border-color: #F28204;
+    border-width: 1px;
+}
+
+.ch07-yellow {
+    background-image: url('../../assets/images/ch-07/ch07-3-bg.webp');
+    background-position: 50% 30%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #ffffff;
+}
+
+.ch07-yellow-title {
+    background-image: linear-gradient(to bottom, #B8AE34, #020204);
+    border-radius: 10px;
+    border-style: solid;
+    border-color: #FCFD44;
+    border-width: 1px;
+}
+
+.ch07-yellow-text {
+    background-image: linear-gradient(to bottom, #B8AE34, #020204);
+    border-radius: 10px;
+    border-style: solid;
+    border-color: #FCFD44;
+    border-width: 1px;
+}
+
+.ch07-blue {
+    background-image: url('../../assets/images/ch-07/ch07-4-bg.webp');
+    background-position: 50% 15%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #ffffff;
+}
+
+.ch07-blue-title {
+    background-image: linear-gradient(to bottom, #65A6C9, #020212);
+    border-radius: 10px;
+    border-style: solid;
+    border-color: #385B6F;
+    border-width: 1px;
+}
+
+.ch07-blue-text {
+    background-image: linear-gradient(to bottom, #65A6C9, #020212);
+    border-radius: 10px;
+    border-style: solid;
+    border-color: #385B6F;
+    border-width: 1px;
+}
+
+.ch07-indigo {
+    background-image: url('../../assets/images/ch-07/ch07-5-bg.webp');
+    background-position: 50% 15%;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.ch07-indigo-title {
+    background-image: radial-gradient(#EFF0F7, #A4AFC3);
+    border-radius: 10px;
+    border-style: solid;
+    border-color: #777CC1;
+    border-width: 1px;
+}
+
+.ch07-indigo-text {
+    background-image: radial-gradient(#EFF0F7, #A4AFC3);
+    border-radius: 10px;
+    border-style: solid;
+    border-color: #777CC1;
+    border-width: 1px;
+}
+
+.ch07-violet {
+    background-image: url('../../assets/images/ch-07/ch07-6-bg.webp');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.ch07-violet-title {
+    background-image: linear-gradient(to bottom, #FEF8FC, #FD9AD9);
+    border-radius: 10px;
+    border-style: solid;
+    border-color: #D474C7;
+    border-width: 1px;
+}
+
+.ch07-violet-text {
+    background-image: linear-gradient(to bottom, #FEF8FC, #FD9AD9);
+    border-radius: 10px;
+    border-style: solid;
+    border-color: #D474C7;
+    border-width: 1px;
 }
