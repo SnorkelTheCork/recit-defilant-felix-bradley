@@ -36,14 +36,17 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 
 | Élément | Responsable | Ce que ça comprend |
 |---|---|---|
-| Chapitres 2, 4, 6, 7, 8 | Bradley | Contenu, intégration, animations |
-| Chapitres 1, 3, 5 | Félix | Contenu, intégration, animations |
+| Chapitres 2, 4, 6, 8 | Bradley | Contenu, intégration, animations |
+| Chapitres 1, 3, 5, 7 | Félix | Contenu, intégration, animations |
 | Média animable 1 : [format] | Bradley | Préparation et intégration |
 | Média animable 2 : [format] | Félix | Préparation et intégration |
 | Composant Vue : barre de progression | Bradley | |
 | *Fetch* externe et dataviz | Félix | |
 | Chargement des chapitres (JSON) | Félix | |
 | Structure commune (HTML, CSS de base, mise en page) | Ensemble | |
+| Extension GSAP : SplitText, chapitres 1-8 | Bradley, Félix | L'effet et son intégration |
+| Extension GSAP : DrawSVG, chapitre 8 | Bradley | L'effet et son intégration |
+| Extension GSAP : ScrollTo, chapitres 1-8 | Bradley, Félix | L'effet et son intégration |
 
 ## 5. Le modèle de données
 
