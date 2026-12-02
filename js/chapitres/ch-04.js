@@ -5,7 +5,109 @@
 // Retourne le HTML du média de ce chapitre.
 export function createMedia(chapter) {
   // Vos données : chapter.contenu (ex. chapter.contenu.sprite)
-  return `<div class=""></div>`;
+  return `
+    <div class="ch04-p1">
+        <p>J'étais désorienté. La lumière aveuglait mes yeux. </p>
+        <p>Les sons résonnaient dans l'appareil. </p>
+        <p>Si je ne rêve pas-- </p>
+        <p>-- tout à fait. </p>
+        <img class="panel_4__1" src="assets/images/ch-04/ch04_01.webp" alt="">
+        <p>Un terrien... hein... </p>
+        <p>... je n'aurais jamais pensé vivre assez longtemps pour voir ce jour... </p>
+        <p>Il a exhalé son dernier souffle, et j'ai entendu ses derniers mots. </p>
+        <img class="panel_4__2" src="assets/images/ch-04/ch04_02.webp" alt="">
+        <p>... Sinestro... </p>
+        <p>Un mot extraterrestre. Je n'avais aucune idée de ce qu'il signifiait. </p>
+        <img class="panel_4__3" src="assets/images/ch-04/ch04_03.webp" alt="">
+        <p>Je n'avais aucune idée de ce que tout cela signifiait. </p>
+        <p>Hal Jordan de la Terre. </p>
+        <p>Tu as la capacité de surmonter une grande peur. </p>
+        <img class="panel_4__4" src="assets/images/ch-04/ch04_04.webp" alt="">
+        <p>Bienvenue dans le Corps des Green Lantern. </p>
+        <img class="panel_4__5" src="assets/images/ch-04/ch04_05.webp" alt="">
+      </div>
+      <div class="ch04-p2">
+        <div>
+          <p>Quoi--? </p>
+          <p>La lumière verte s'est greffée sur mon corps. C'était chaud. </p>
+          <img class="panel_4__6" src="assets/images/ch-04/ch04_06.webp" alt="">
+        </div>
+        <div>
+          <p>Mais le noir était froid comme la glace</p>
+          <img class="panel_4__7" src="assets/images/ch-04/ch04_07.webp" alt="">
+        </div>
+        <div>
+          <p>J'ai besoin d'air. Il faut que je sorte. </p>
+          <p>Volonté reconnue. Anneau en ligne. </p>
+          <p>C'est qui ça ? Qui parle--? </p>
+          <p>Ordres acceptés. </p>
+          <p>C'est l'anneau ? </p>
+          <p>Affirmatif. </p>
+          <img class="panel_4__8" src="assets/images/ch-04/ch04_08.webp" alt="">
+        </div>
+        <div>
+          <img class="panel_4__9" src="assets/images/ch-04/ch04_09.webp" alt="">
+        </div>
+      </div>
+      <div class="ch04-p3">
+        <img class="panel_4__10" src="assets/images/ch-04/ch04_10.webp" alt="">
+        <img class="panel_4__11" src="assets/images/ch-04/ch04_11.webp" alt="">
+        <div class="ch04-p3__1">
+          <div>
+            <p>Il n'y avait pas le vrombissement d'un moteur. </p>
+            <p>Aucun manche à tirer. </p>
+            <p>Aucune tour à qui demander la permission. </p>
+            <img class="panel_4__12" src="assets/images/ch-04/ch04_12.webp" alt="">
+          </div>
+          <div>
+            <p>C'était juste moi. </p>
+            <img class="panel_4__13" src="assets/images/ch-04/ch04_13.webp" alt="">
+          </div>
+          <div>
+            <p>Moi et l'anneau. </p>
+            <img class="panel_4__14" src="assets/images/ch-04/ch04_14.webp" alt="">
+          </div>
+          <div>
+            <p>AHAHAHAHA! </p>
+            <img class="panel_4__15" src="assets/images/ch-04/ch04_15.webp" alt="">
+          </div>
+        </div>
+      </div>
+      <div class="ch04-p4">
+        <p class="separateur">... Vous avez l'autorisation d'allumer le réacteur quatre, Laminski. </p>
+        <img class="panel_4__16" src="assets/images/ch-04/ch04_16.webp" alt="">
+        <div class="ch04-p4__1">
+          <div>
+            <p>Laminski, vous recevez ? </p>
+            <p>Ouais, ouais, je reçois, la tour. </p>
+            <p>Vous êtes au courant, non ? Ferris Air a racheté Arden. Carl Ferris-- </p>
+            <p>Carl Ferris est retraité depuis des années, il a ce petit bout de chair qu'il appelle sa fille pour gérer ses aérodromes. </p>
+            <p>D'ici une semaine, je vais lui donner un nouveau sens au terme "piste d'atterrissa--"</p>
+            <img class="panel_4__17" src="assets/images/ch-04/ch04_17.webp" alt="">
+          </div>
+          <div>
+            <img class="panel_4__18" src="assets/images/ch-04/ch04_18.webp" alt="">
+          </div>
+          <div>
+            <p>Laminski ? Laminski, c'est quoi ce bordel ? </p>
+            <p>Je... je ne... </p>
+            <img class="panel_4__19" src="assets/images/ch-04/ch04_19.webp" alt="">
+          </div>
+        </div>
+        <p>Dix fois le pilote. </p>
+        <p>Vous perdez le contrôle, Laminski ?! </p>
+        <img class="panel_4__20" src="assets/images/ch-04/ch04_20.webp" alt="">
+        <p>Perdre son sang-froid à quinze mille pieds... </p>
+        <img class="panel_4__21" src="assets/images/ch-04/ch04_22.webp" alt="">
+        <p>... ça se paie. </p>
+        <p>Allez, Laminski. </p>
+        <img class="panel_4__22" src="assets/images/ch-04/ch04_21.webp" alt="">
+      </div>
+      <div class="ch04-p5">
+        <p>Aucune peur. </p>
+        <img class="panel_4__23" src="assets/images/ch-04/ch04_23.webp" alt="">
+      </div>
+  `;
 }
 
 // Appelée par main.js, une fois tout le HTML dans la page.
