@@ -53,3 +53,19 @@ mettre le texte dans mes chapitres et améliorer les animations
 
 ### Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
 Je n'ai pas utilisé de IA.
+
+## Bloc 4
+### Qu'est-ce que j'ai accompli depuis le dernier bloc?
+J'ai fait les animations et le css des chapitres 1, 3, 5 et 7 et j'ai fait le code java script pour construire les chapitres dynamiquement.
+
+### Quelle a été ma principale difficulté et comment je l'ai surmontée?
+J'aivais de la difficulté à faire le  java script, mais en lisant les étapes et en étudiant le code j'ai réussi à fire du code qui fonctionne.
+
+### Qu'est-ce que j'ai appris que je ne savais pas avant?
+j'ai appris à utiliser map et join en java script.
+
+### Quelle est ma prochaine étape concrète?
+Intégrer l'API et finir d'intégrer le texte.
+
+### Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
+Je n'ai pas utilisé de IA.

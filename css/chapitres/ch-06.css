@@ -1,0 +1,19 @@
+#ch06 {
+    height: auto;
+    margin: auto;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.ch06-p1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.ring {
+    width: 90vw;
+    height: 100%;
+}
