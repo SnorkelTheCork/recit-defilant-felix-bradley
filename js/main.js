@@ -34,6 +34,15 @@ async function  loadChapters() {
   return chapitres;
 }
 
+function createChapter(chapitre, chapterModule) {
+  return `
+  <section id="${chapitre.id}">
+    <h2>${chapitre.titre}</h2>
+    ${chapterModule.createMedia()}
+  </section>
+  `;
+}
+
 async function init() {
   const chapitres = await loadChapters();
 
@@ -46,21 +55,16 @@ async function init() {
   chapitres.forEach((chapitre, index) => {
     const section = document.getElementById(chapitre.id);
     chapterModules[index].animate(section, chapitre);
+    ScrollTrigger.refresh();
   });
 
   // 4. La page est complète : ScrollTrigger recalcule ses repères
-  ScrollTrigger.refresh();
+  setTimeout(() => {
+    ScrollTrigger.refresh();
+  }, 1000);
 }
 
 init();
 
 console.table()
 
-function createChapter(chapitre, chapterModule) {
-  return `
-  <section>
-    <h2>${chapitre.titre}</h2>
-    ${chapterModule.createMedia()}
-  </section>
-  `;
-}
