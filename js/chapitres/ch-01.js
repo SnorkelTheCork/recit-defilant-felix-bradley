@@ -7,30 +7,9 @@ export function createMedia(chapter) {
   // Vos données : chapter.contenu (ex. chapter.contenu.sprite)
   return `
       <div class="ch1-p1">
-        <div class="ch01-text-1">
-          <p class="ch01-bubble-green">De quoi as-tu peur?</p>
-          <p class="ch01-bubble-green">Les gens aiment me poser cette question. Quand ils le font, ils affichent ce sourire entendu, comme s'ils s'attendaient à ce que je réponde : "Rien".</p>
-          <p class="ch01-bubble-green">Je vais dans leur sens la plupart du temps, parce que c'est ce qu'ils veulent entendre.</p>
-          <p class="ch01-bubble-green">"Je n'ai peur de rien."</p>
-        </div>
         <img class="ch1-p1-frame" src="assets/images/ch-01/ch01-01.webp">
-        <div class="ch01-text-2">
-          <p class="ch01-bubble-green">Ils pensent que je suis né sans peur.</p>
-          <p class="ch01-bubble-green">Ils se trompent.</p>
-          <p class="ch01-bubble-green">Ils pensent que cet anneau me donne le pouvoir de tout faire.</p>
-          <p class="ch01-bubble-green">Ils se trompent à ce sujet aussi.</p>
-        </div>
         <img class="ch1-p1-frame" src="assets/images/ch-01/ch01-02.webp">
-        <div class="ch01-text-3">
-          <p class="ch01-bubble-green">Avant qu'on ne me donne la plus grande arme de l'univers, avant que je ne voyage vers les étoiles...</p>
-          <p class="ch01-bubble-green">... mon père m'a donné le pouvoir de tout faire.</p>
-          <p class="ch01-bubble-green">Il m'a dit que je pouvais devenir tout ce que je voulais être.</p>
-        </div>
         <img class="ch1-p1-frame" src="assets/images/ch-01/ch01-03.webp">
-      </div>
-      <div class="ch01-text-4">
-        <p class="ch01-bubble-green">Et je voulais être exactement comme lui.</p>
-        <p class="ch01-bubble-white">VAS Y, PAPA !</p>
       </div>
       <img class="ch1-p2-frame1" src="assets/images/ch-01/ch01-04.webp">
       <img class="ch1-p2-frame2" src="assets/images/ch-01/ch01-05.webp">
@@ -66,8 +45,8 @@ export function animate(section, chapter) {
     duration: 1.5,
     scrollTrigger: {
       trigger: ".ch1-p2-frame1",
-      start: "top 30%",
-      markers: true,
+      start: "top 25%",
+      markers: false,
     },
   });
 
@@ -78,7 +57,7 @@ export function animate(section, chapter) {
     duration: 0.5,
     scrollTrigger: {
       trigger: ".ch1-p2-frame2",
-      start: "top 30%",
+      start: "top 25%",
       markers: false,
     },
   });
@@ -90,7 +69,7 @@ export function animate(section, chapter) {
     duration: 0.5,
     scrollTrigger: {
       trigger: ".ch1-p3",
-      start: "top 30%",
+      start: "top 20%",
       markers: false,
     },
   });
@@ -102,7 +81,7 @@ export function animate(section, chapter) {
     duration: 0.5,
     scrollTrigger: {
       trigger: ".ch1-p4-frame1",
-      start: "top 40%",
+      start: "top 30%",
       markers: false,
     },
   });
@@ -110,9 +89,10 @@ export function animate(section, chapter) {
     y: 50,
     opacity: 0,
     duration: 0.5,
+    delay: 0.2,
     scrollTrigger: {
       trigger: ".ch1-p4-frame2",
-      start: "top 35%",
+      start: "top 30%",
       markers: false,
     },
   });
@@ -124,7 +104,7 @@ export function animate(section, chapter) {
     duration: 0.5,
     scrollTrigger: {
       trigger: ".ch1-p5",
-      start: "top 40%",
+      start: "top 30%",
       markers: false,
     },
   });
@@ -134,7 +114,7 @@ export function animate(section, chapter) {
     duration: 0.5,
     scrollTrigger: {
       trigger: ".ch1-p6",
-      start: "top 40%",
+      start: "top 30%",
       markers: false,
     },
   });
@@ -146,7 +126,7 @@ export function animate(section, chapter) {
     duration: 1,
     scrollTrigger: {
       trigger: ".ch1-p7-frame1",
-      start: "top 40%",
+      start: "top 35%",
       markers: false,
     },
   });
@@ -156,8 +136,8 @@ export function animate(section, chapter) {
     duration: 1.5,
     scrollTrigger: {
       trigger: ".ch1-p7-frame2",
-      start: "top 30%",
-      markers: false,
+      start: "top 25%",
+      markers: true,
     },
   });
   // Cherchez vos éléments DANS la section :

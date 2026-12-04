@@ -36,7 +36,7 @@ async function  loadChapters() {
 
 function createChapter(chapitre, chapterModule) {
   return `
-  <section>
+  <section id="${chapitre.id}">
     <h2>${chapitre.titre}</h2>
     ${chapterModule.createMedia()}
   </section>
@@ -55,6 +55,7 @@ async function init() {
   chapitres.forEach((chapitre, index) => {
     const section = document.getElementById(chapitre.id);
     chapterModules[index].animate(section, chapitre);
+    ScrollTrigger.refresh();
   });
 
   // 4. La page est complète : ScrollTrigger recalcule ses repères
