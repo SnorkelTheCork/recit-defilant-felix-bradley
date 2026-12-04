@@ -24,8 +24,7 @@ const chaptersArr = Array.from(sections).map((section) => ({
 // vue js
 import { createNavigation } from "./navigation.js";
 import { createProgressBar } from "./progression.js";
-createProgressBar();
-createNavigation(chaptersArr);
+
 
 // chapitres json
 async function  loadChapters() {
@@ -57,7 +56,8 @@ async function init() {
     chapterModules[index].animate(section, chapitre);
     ScrollTrigger.refresh();
   });
-
+createProgressBar();
+createNavigation(chapitres);
   // 4. La page est complète : ScrollTrigger recalcule ses repères
   setTimeout(() => {
     ScrollTrigger.refresh();
@@ -68,3 +68,11 @@ init();
 
 console.table()
 
+function createChapter(chapitre, chapterModule) {
+  return `
+  <section id="${chapitre.id}">
+    <h2>${chapitre.titre}</h2>
+    ${chapterModule.createMedia()}
+  </section>
+  `;
+}
