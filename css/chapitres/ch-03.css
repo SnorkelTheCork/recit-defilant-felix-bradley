@@ -5,11 +5,15 @@
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
 }
 
 .ch3-p1 {
     width: 75vw;
     margin: auto;
+    position: relative;
+    left: 50%;
+    transform: translate(-50%, 0px);
 }
 
 .ch3-p2 {
@@ -25,6 +29,7 @@
 
 .ch3-p3 {
     display: flex;
+    justify-content: center;
 }
 
 .ch3-p3-frame1 {
@@ -50,13 +55,16 @@
 }
 
 .ch3-p4 {
-    width: 70vw;
-    margin: 20px;
+    width: 80vw;
+    margin: 20px 0;
+    position: relative;
+    left: 50%;
+    transform: translate(-50%, 0px);
 }
 
 .ch3-p5 {
     display: flex;
-    align-items:center;
+    justify-content: center;
 }
 
 .ch3-p5-frame {
@@ -66,7 +74,7 @@
 
 .ch3-p6 {
     display: flex;
-    align-items: center;
+    justify-content: center;
 }
 
 .ch3-p6-frame {
@@ -76,7 +84,7 @@
 
 .ch3-p7 {
     display: flex;
-    align-items: center;
+    justify-content: center;
 }
 
 .ch3-p7-frame {
@@ -88,6 +96,7 @@
     display: flex;
     flex-direction: column;
     justify-content: center;
+    align-items: center;
 }
 
 .ch3-p8-frame {
@@ -98,4 +107,7 @@
 .ch3-p9 {
     width: 90vw;
     margin: auto;
+    position: relative;
+    left: 50%;
+    transform: translate(-50%, 0px);
 }
