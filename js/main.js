@@ -58,7 +58,9 @@ async function init() {
   });
 
   // 4. La page est complète : ScrollTrigger recalcule ses repères
-  ScrollTrigger.refresh();
+  setTimeout(() => {
+    ScrollTrigger.refresh();
+  }, 1000);
 }
 
 init();
