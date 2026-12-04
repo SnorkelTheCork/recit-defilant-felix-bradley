@@ -34,6 +34,15 @@ async function  loadChapters() {
   return chapitres;
 }
 
+function createChapter(chapitre, chapterModule) {
+  return `
+  <section>
+    <h2>${chapitre.titre}</h2>
+    ${chapterModule.createMedia()}
+  </section>
+  `;
+}
+
 async function init() {
   const chapitres = await loadChapters();
 
@@ -56,11 +65,3 @@ init();
 
 console.table()
 
-function createChapter(chapitre, chapterModule) {
-  return `
-  <section>
-    <h2>${chapitre.titre}</h2>
-    ${chapterModule.createMedia()}
-  </section>
-  `;
-}

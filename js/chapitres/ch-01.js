@@ -67,7 +67,7 @@ export function animate(section, chapter) {
     scrollTrigger: {
       trigger: ".ch1-p2-frame1",
       start: "top 30%",
-      markers: false,
+      markers: true,
     },
   });
 
