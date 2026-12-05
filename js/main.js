@@ -66,12 +66,3 @@ async function init() {
 init();
 
 console.table()
-
-function createChapter(chapitre, chapterModule) {
-  return `
-  <section id="${chapitre.id}">
-    <h2>${chapitre.titre}</h2>
-    ${chapterModule.createMedia()}
-  </section>
-  `;
-}
