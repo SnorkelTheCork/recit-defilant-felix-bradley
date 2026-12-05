@@ -45,9 +45,10 @@ export function animate(section, chapter) {
     duration: 1.5,
     scrollTrigger: {
       trigger: ".ch1-p2-frame1",
-      start: "top 25%",
-      toggleActions: "play none none reset",
-      markers: true,
+      start: "top 100%",
+      end: "top 25%",
+      toggleActions: "none play none reset",
+      markers: false,
     },
   });
 
@@ -58,8 +59,9 @@ export function animate(section, chapter) {
     duration: 0.5,
     scrollTrigger: {
       trigger: ".ch1-p2-frame2",
-      start: "top 25%",
-      toggleActions: "play none none reset",
+      start: "top 100%",
+      end: "top 25%",
+      toggleActions: "none play none reset",
       markers: false,
     },
   });
@@ -71,8 +73,9 @@ export function animate(section, chapter) {
     duration: 0.5,
     scrollTrigger: {
       trigger: ".ch1-p3",
-      start: "top 20%",
-      toggleActions: "play none none reset",
+      start: "top 100%",
+      end: "top 20%",
+      toggleActions: "none play none reset",
       markers: false,
     },
   });
@@ -84,8 +87,9 @@ export function animate(section, chapter) {
     duration: 0.5,
     scrollTrigger: {
       trigger: ".ch1-p4-frame1",
-      start: "top 30%",
-      toggleActions: "play none none reset",
+      start: "top 100%",
+      end: "top 30%",
+      toggleActions: "none play none reset",
       markers: false,
     },
   });
@@ -96,8 +100,9 @@ export function animate(section, chapter) {
     delay: 0.2,
     scrollTrigger: {
       trigger: ".ch1-p4-frame2",
-      start: "top 30%",
-      toggleActions: "play none none reset",
+      start: "top 100%",
+      end: "top 30%",
+      toggleActions: "none play none reset",
       markers: false,
     },
   });
@@ -109,8 +114,9 @@ export function animate(section, chapter) {
     duration: 0.5,
     scrollTrigger: {
       trigger: ".ch1-p5",
-      start: "top 30%",
-      toggleActions: "play none none reset",
+      start: "top 100%",
+      end: "top 30%",
+      toggleActions: "none play none reset",
       markers: false,
     },
   });
@@ -120,7 +126,9 @@ export function animate(section, chapter) {
     duration: 0.5,
     scrollTrigger: {
       trigger: ".ch1-p6",
-      start: "top 30%",
+      start: "top 100%",
+      end: "top 30%",
+      toggleActions: "none play none reset",
       markers: false,
     },
   });
@@ -132,7 +140,9 @@ export function animate(section, chapter) {
     duration: 1,
     scrollTrigger: {
       trigger: ".ch1-p7-frame1",
-      start: "top 35%",
+      start: "top 100%",
+      end: "top 35%",
+      toggleActions: "none play none reset",
       markers: false,
     },
   });
@@ -142,8 +152,10 @@ export function animate(section, chapter) {
     duration: 1.5,
     scrollTrigger: {
       trigger: ".ch1-p7-frame2",
-      start: "top 25%",
-      markers: true,
+      start: "top 100%",
+      end: "top 25%",
+      toggleActions: "none play none reset",
+      markers: false,
     },
   });
   // Cherchez vos éléments DANS la section :
