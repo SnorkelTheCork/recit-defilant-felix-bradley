@@ -48,7 +48,7 @@ export function animate(section, chapter) {
       start: "top 100%",
       end: "top 25%",
       toggleActions: "none play none reset",
-      markers: true,
+      markers: false,
     },
   });
 
