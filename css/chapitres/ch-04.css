@@ -132,12 +132,15 @@
 }
 
 .ch04-p5 {
+    position: relative;
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 
 .panel_4__23 {
+    display: block;
     width: 100vw;
     height: 100vh;
+    z-index: 0;
 }
