@@ -7,31 +7,31 @@ export function createMedia(chapter) {
   // Vos données : chapter.contenu (ex. chapter.contenu.sprite)
   return `
       <div class="ch1-p1">
-        <img class="ch1-p1-frame" src="assets/images/ch-01/ch01-01.webp">
-        <img class="ch1-p1-frame" src="assets/images/ch-01/ch01-02.webp">
-        <img class="ch1-p1-frame" src="assets/images/ch-01/ch01-03.webp">
+        <img class="ch1-p1-frame" src="${chapter.contenu.images[0]}">
+        <img class="ch1-p1-frame" src="${chapter.contenu.images[1]}">
+        <img class="ch1-p1-frame" src="${chapter.contenu.images[2]}">
       </div>
-      <img class="ch1-p2-frame1" src="assets/images/ch-01/ch01-04.webp">
-      <img class="ch1-p2-frame2" src="assets/images/ch-01/ch01-05.webp">
+      <img class="ch1-p2-frame1" src="${chapter.contenu.images[3]}">
+      <img class="ch1-p2-frame2" src="${chapter.contenu.images[4]}">
       <div class="ch1-p3">
-        <img class="ch1-p3-frame" src="assets/images/ch-01/ch01-06.webp">
-        <img class="ch1-p3-frame" src="assets/images/ch-01/ch01-07.webp">
-        <img class="ch1-p3-frame" src="assets/images/ch-01/ch01-08.webp">
+        <img class="ch1-p3-frame" src="${chapter.contenu.images[5]}">
+        <img class="ch1-p3-frame" src="${chapter.contenu.images[6]}">
+        <img class="ch1-p3-frame" src="${chapter.contenu.images[7]}">
       </div>
       <div class="ch1-p4">
-        <img class="ch1-p4-frame1" src="assets/images/ch-01/ch01-09.webp">
-        <img class="ch1-p4-frame2" src="assets/images/ch-01/ch01-10.webp">
+        <img class="ch1-p4-frame1" src="${chapter.contenu.images[8]}">
+        <img class="ch1-p4-frame2" src="${chapter.contenu.images[9]}">
       </div>
       <div class="ch1-p5">
-        <img class="ch1-p5-frame" src="assets/images/ch-01/ch01-11.webp">
-        <img class="ch1-p5-frame" src="assets/images/ch-01/ch01-12.webp">
+        <img class="ch1-p5-frame" src="${chapter.contenu.images[10]}">
+        <img class="ch1-p5-frame" src="${chapter.contenu.images[11]}">
       </div>
       <div class="ch1-p6">
-        <img class="ch1-p6-frame" src="assets/images/ch-01/ch01-13.webp">
-        <img class="ch1-p6-frame" src="assets/images/ch-01/ch01-14.webp">
+        <img class="ch1-p6-frame" src="${chapter.contenu.images[12]}">
+        <img class="ch1-p6-frame" src="${chapter.contenu.images[13]}">
       </div>
-      <img class="ch1-p7-frame1" src="assets/images/ch-01/ch01-15.webp">
-      <img class="ch1-p7-frame2" src="assets/images/ch-01/ch01-16.webp">
+      <img class="ch1-p7-frame1" src="${chapter.contenu.images[14]}">
+      <img class="ch1-p7-frame2" src="${chapter.contenu.images[15]}">
   `;
 }
 
@@ -46,7 +46,8 @@ export function animate(section, chapter) {
     scrollTrigger: {
       trigger: ".ch1-p2-frame1",
       start: "top 25%",
-      markers: false,
+      toggleActions: "play none none reset",
+      markers: true,
     },
   });
 
@@ -58,6 +59,7 @@ export function animate(section, chapter) {
     scrollTrigger: {
       trigger: ".ch1-p2-frame2",
       start: "top 25%",
+      toggleActions: "play none none reset",
       markers: false,
     },
   });
@@ -70,6 +72,7 @@ export function animate(section, chapter) {
     scrollTrigger: {
       trigger: ".ch1-p3",
       start: "top 20%",
+      toggleActions: "play none none reset",
       markers: false,
     },
   });
@@ -82,6 +85,7 @@ export function animate(section, chapter) {
     scrollTrigger: {
       trigger: ".ch1-p4-frame1",
       start: "top 30%",
+      toggleActions: "play none none reset",
       markers: false,
     },
   });
@@ -93,6 +97,7 @@ export function animate(section, chapter) {
     scrollTrigger: {
       trigger: ".ch1-p4-frame2",
       start: "top 30%",
+      toggleActions: "play none none reset",
       markers: false,
     },
   });
@@ -105,6 +110,7 @@ export function animate(section, chapter) {
     scrollTrigger: {
       trigger: ".ch1-p5",
       start: "top 30%",
+      toggleActions: "play none none reset",
       markers: false,
     },
   });
