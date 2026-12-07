@@ -39,19 +39,19 @@
 }
 
 .panel_4__6 {
-    width: 25vw;
+    width: 100%;
 }
 
 .panel_4__7 {
-    width: 25vw;
+    width: 100%;
 }
 
 .panel_4__8 {
-    width: 25vw;
+    width: 100%;
 }
 
 .panel_4__9 {
-    width: 25vw;
+    width: 100%;
 }
 
 .ch04-p3 {
@@ -140,7 +140,7 @@
 
 .panel_4__23 {
     display: block;
-    width: 100vw;
+    width: 95vw;
     height: 100vh;
     z-index: 0;
 }
