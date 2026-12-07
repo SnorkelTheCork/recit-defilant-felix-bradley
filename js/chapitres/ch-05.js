@@ -77,7 +77,7 @@ export function animate(section, chapter) {
     },
   });
   gsap.from(".ch05-1-container-2", {
-    x: -50,
+    y: 50,
     opacity: 0,
     duration: 0.5,
     scrollTrigger: {
@@ -101,7 +101,7 @@ export function animate(section, chapter) {
     },
   });
   gsap.from(".ch05-2-2", {
-    x: 50,
+    y: 50,
     opacity: 0,
     duration: 0.5,
     scrollTrigger: {
@@ -113,7 +113,7 @@ export function animate(section, chapter) {
     },
   });
   gsap.from(".ch05-2-3", {
-    y: 50,
+    x: -50,
     opacity: 0,
     duration: 0.5,
     scrollTrigger: {

@@ -109,7 +109,7 @@ export function animate(section, chapter) {
     },
   });
   gsap.from(".ch07-yellow", {
-    x: 50,
+    y: 50,
     opacity: 0,
     duration: 1.5,
     scrollTrigger: {
@@ -133,7 +133,7 @@ export function animate(section, chapter) {
     },
   });
   gsap.from(".ch07-indigo", {
-    x: 50,
+    y: 50,
     opacity: 0,
     duration: 1.5,
     scrollTrigger: {
@@ -145,7 +145,7 @@ export function animate(section, chapter) {
     },
   });
   gsap.from(".ch07-violet", {
-    y: 50,
+    x: -50,
     opacity: 0,
     duration: 1.5,
     scrollTrigger: {

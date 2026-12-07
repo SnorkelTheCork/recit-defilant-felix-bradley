@@ -82,7 +82,7 @@ export function animate(section, chapter) {
 
   // frame 9 et 10
   gsap.from(".ch1-p4-frame1", {
-    y: 50,
+    y: -50,
     opacity: 0,
     duration: 0.5,
     scrollTrigger: {
@@ -109,7 +109,7 @@ export function animate(section, chapter) {
 
   // frame 11 à 14
   gsap.from(".ch1-p5", {
-    x: 50,
+    x: -50,
     opacity: 0,
     duration: 0.5,
     scrollTrigger: {

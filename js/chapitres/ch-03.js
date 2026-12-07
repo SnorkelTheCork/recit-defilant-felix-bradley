@@ -6,38 +6,38 @@
 export function createMedia(chapter) {
   // Vos données : chapter.contenu (ex. chapter.contenu.sprite)
   return `
-    <img class="ch3-p1" src="assets/images/ch-03/ch03-01.webp">
+    <img class="ch3-p1" src="${chapter.contenu.images[0]}">
       <div class="ch3-p2">
-        <img class="ch3-p2-frame" src="assets/images/ch-03/ch03-02.webp">
-        <img class="ch3-p2-frame" src="assets/images/ch-03/ch03-03.webp">
-        <img class="ch3-p2-frame" src="assets/images/ch-03/ch03-04.webp">
+        <img class="ch3-p2-frame" src="${chapter.contenu.images[1]}">
+        <img class="ch3-p2-frame" src="${chapter.contenu.images[2]}">
+        <img class="ch3-p2-frame" src="${chapter.contenu.images[3]}">
       </div>
       <div class="ch3-p3">
-        <img class="ch3-p3-frame1" src="assets/images/ch-03/ch03-05.webp">
-        <img class="ch3-p3-frame2" src="assets/images/ch-03/ch03-06.webp">
-        <img class="ch3-p3-frame3" src="assets/images/ch-03/ch03-07.webp">
-        <img class="ch3-p3-frame4" src="assets/images/ch-03/ch03-08.webp">
+        <img class="ch3-p3-frame1" src="${chapter.contenu.images[4]}">
+        <img class="ch3-p3-frame2" src="${chapter.contenu.images[5]}">
+        <img class="ch3-p3-frame3" src="${chapter.contenu.images[6]}">
+        <img class="ch3-p3-frame4" src="${chapter.contenu.images[7]}">
       </div>
-      <img class="ch3-p4" src="assets/images/ch-03/ch03-09.webp">
+      <img class="ch3-p4" src="${chapter.contenu.images[8]}">
       <div class="ch3-p5">
-        <img class="ch3-p5-frame" src="assets/images/ch-03/ch03-10.webp">
-        <img class="ch3-p5-frame" src="assets/images/ch-03/ch03-11.webp">
+        <img class="ch3-p5-frame" src="${chapter.contenu.images[9]}">
+        <img class="ch3-p5-frame" src="${chapter.contenu.images[10]}">
       </div>
       <div class="ch3-p6">
-        <img class="ch3-p6-frame" src="assets/images/ch-03/ch03-12.webp">
-        <img class="ch3-p6-frame" src="assets/images/ch-03/ch03-13.webp">
-        <img class="ch3-p6-frame" src="assets/images/ch-03/ch03-14.webp">
+        <img class="ch3-p6-frame" src="${chapter.contenu.images[11]}">
+        <img class="ch3-p6-frame" src="${chapter.contenu.images[12]}">
+        <img class="ch3-p6-frame" src="${chapter.contenu.images[13]}">
       </div>
       <div class="ch3-p7">
-        <img class="ch3-p7-frame" src="assets/images/ch-03/ch03-15.webp">
-        <img class="ch3-p7-frame" src="assets/images/ch-03/ch03-16.webp">
-        <img class="ch3-p7-frame" src="assets/images/ch-03/ch03-17.webp">
+        <img class="ch3-p7-frame" src="${chapter.contenu.images[14]}">
+        <img class="ch3-p7-frame" src="${chapter.contenu.images[15]}">
+        <img class="ch3-p7-frame" src="${chapter.contenu.images[16]}">
       </div>
       <div class="ch3-p8">
-        <img class="ch3-p8-frame" src="assets/images/ch-03/ch03-18.webp">
-        <img class="ch3-p8-frame" src="assets/images/ch-03/ch03-19.webp">
+        <img class="ch3-p8-frame" src="${chapter.contenu.images[17]}">
+        <img class="ch3-p8-frame" src="${chapter.contenu.images[18]}">
       </div>
-      <img class="ch3-p9" src="assets/images/ch-03/ch03-20.webp">
+      <img class="ch3-p9" src="${chapter.contenu.images[19]}">
   `;
 }
 
