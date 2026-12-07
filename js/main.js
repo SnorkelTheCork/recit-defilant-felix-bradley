@@ -33,6 +33,7 @@ async function  loadChapters() {
   return chapitres;
 }
 
+// fonction pour créer la base des chapitres
 function createChapter(chapitre, chapterModule) {
   return `
   <section id="${chapitre.id}">
@@ -42,9 +43,10 @@ function createChapter(chapitre, chapterModule) {
   `;
 }
 
+// fonction init
 async function init() {
   const chapitres = await loadChapters();
-
+  
   const recit = document.querySelector("#recit");
   recit.innerHTML = chapitres
     .map((chapitre, index) => createChapter(chapitre, chapterModules[index]))
@@ -61,6 +63,9 @@ async function init() {
   setTimeout(() => {
     ScrollTrigger.refresh();
   }, 1000);
+  setTimeout(() => {
+    ScrollTrigger.refresh();
+  }, 2000);
 }
 
 init();
