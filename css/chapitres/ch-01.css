@@ -90,63 +90,10 @@
 }
 
 .ch1-p7-frame2 {
-    margin-top: 20px;
+    margin: 20px auto;
     width: 95vw;
-}
-
-/* bulles de texte */
-
-.ch01-bubble-green {
-    background-image: linear-gradient(to right, #10BB01, #2D482B);
-    color: #ffffff;
-    border-radius: 10px;
-    padding: 10px;
-    margin: 10px;
-    width: auto;
-    display: inline-block;
-}
-
-.ch01-bubble-white {
-    background-color: #ffffff;
-    border-radius: 20px;
-    border-style: solid;
-    border-width: 2px;
-    border-color: #000000;
-    padding: 10px;
-    margin: 10px;
-    width: auto;
-    display: inline-block;
-}
-
-.ch01-text-1 {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    width: 70vw;
-}
-
-.ch01-text-2 {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    width: 70vw;
-}
-
-.ch01-text-3 {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    width: 70vw;
-}
-
-.ch01-text-4 {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: start;
-    width: 50vw;
+    position: relative;
+    left: 50%;
+    transform: translate(-50%, 0px);
 }
 
