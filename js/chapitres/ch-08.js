@@ -5,7 +5,7 @@
 // Retourne le HTML du média de ce chapitre.
 export function createMedia(chapter) {
   // Vos données : chapter.contenu (ex. chapter.contenu.sprite)
-  return `<
+  return `
     <div class="ch08-p1">
         <p>Il existe de nombreux Green Lantern emblématiques, tels que Hal Jordan, John Stewart, Kyle Rayner, Guy Gardner, Alan Scott, Jessica Cruz et bien d’autres. Peut-être qu’un jour, tu feras partie de leur nombre, à condition que tu puisses répondre à une seule question...</p>
         <img src="assets/images/ch-08/ch08_01.webp" alt="Image des Green Lanterns les plus connus">

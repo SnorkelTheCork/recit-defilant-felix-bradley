@@ -66,7 +66,7 @@ export function animate(section, chapter) {
     duration: 1.5,
     scrollTrigger: {
       trigger: ".ch1-p2-frame1",
-      start: "top 30%",
+      start: "top 25%",
       markers: false,
     },
   });
@@ -78,7 +78,7 @@ export function animate(section, chapter) {
     duration: 0.5,
     scrollTrigger: {
       trigger: ".ch1-p2-frame2",
-      start: "top 30%",
+      start: "top 25%",
       markers: false,
     },
   });
@@ -90,7 +90,7 @@ export function animate(section, chapter) {
     duration: 0.5,
     scrollTrigger: {
       trigger: ".ch1-p3",
-      start: "top 30%",
+      start: "top 20%",
       markers: false,
     },
   });
@@ -102,7 +102,7 @@ export function animate(section, chapter) {
     duration: 0.5,
     scrollTrigger: {
       trigger: ".ch1-p4-frame1",
-      start: "top 40%",
+      start: "top 30%",
       markers: false,
     },
   });
@@ -110,9 +110,10 @@ export function animate(section, chapter) {
     y: 50,
     opacity: 0,
     duration: 0.5,
+    delay: 0.2,
     scrollTrigger: {
       trigger: ".ch1-p4-frame2",
-      start: "top 35%",
+      start: "top 30%",
       markers: false,
     },
   });
@@ -124,7 +125,7 @@ export function animate(section, chapter) {
     duration: 0.5,
     scrollTrigger: {
       trigger: ".ch1-p5",
-      start: "top 40%",
+      start: "top 30%",
       markers: false,
     },
   });
@@ -134,7 +135,7 @@ export function animate(section, chapter) {
     duration: 0.5,
     scrollTrigger: {
       trigger: ".ch1-p6",
-      start: "top 40%",
+      start: "top 30%",
       markers: false,
     },
   });
@@ -146,7 +147,7 @@ export function animate(section, chapter) {
     duration: 1,
     scrollTrigger: {
       trigger: ".ch1-p7-frame1",
-      start: "top 40%",
+      start: "top 35%",
       markers: false,
     },
   });
@@ -156,8 +157,8 @@ export function animate(section, chapter) {
     duration: 1.5,
     scrollTrigger: {
       trigger: ".ch1-p7-frame2",
-      start: "top 30%",
-      markers: false,
+      start: "top 25%",
+      markers: true,
     },
   });
   // Cherchez vos éléments DANS la section :

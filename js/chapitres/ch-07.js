@@ -129,7 +129,7 @@ export function animate(section, chapter) {
     opacity: 0,
     duration: 1.5,
     scrollTrigger: {
-      trigger: ".ch07-indogo",
+      trigger: ".ch07-indigo",
       start: "top 40%",
       markers: false,
     },
