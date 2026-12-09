@@ -27,7 +27,7 @@ Le récit commence avec la façon dont les Gardiens ont créé le premier anneau
 | 4 | Premier vol. | On voit Hal accepter l’anneau et devenir un Green Lantern. | | | | Bradley |
 | 5 | Servir et protéger. | On apprend combien il y a de Green Lanterns, combien il existe de secteurs et combien de planètes ils doivent protéger. | | | | Félix |
 | 6 | Feu vert. | Nous découvrons quels pouvoirs possède un Green Lantern et comment il les utilise. | | | | Bradley |
-| 7 | La Nuit la plus noire. | Nous en apprenons davantage sur les ennemis du Corps des Green Lantern et sur les prophéties dangereuses. | | | | Bradley |
+| 7 | La Nuit la plus noire. | Nous en apprenons davantage sur les ennemis du Corps des Green Lantern et sur les prophéties dangereuses. | | | | Félix |
 | 8 | La lumière de Green Lantern. | Enfin, nous découvrons les différents membres du Corps, ainsi qu’une invitation à les rejoindre. | | | | Bradley |
 
 Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, IntersectionObserver) apparaît au moins une fois.
@@ -55,15 +55,19 @@ Un exemple d'objet chapitre, tel qu'il sera dans votre fichier JSON :
 
 ```json
 {
-  "id": 1,
-  "titre": "...",
-  "texte": "...",
-  "medias": [
-    { "type": "image", "src": "assets/images/image.webp", "alt": "..." },
-    { "type": "image", "src": "assets/images/image.webp", "alt": "..." },
-    { "type": "image", "src": "assets/images/image.webp", "alt": "..." }
-  ]
-}
+  "id": "chapitre01",
+  "numero": 1,
+  "titre": "Vol d'essai",
+  "responsable": "Félix",
+  "texte": ["Premier paragraphe...", "Deuxième paragraphe..."],
+  "contenu": {
+    "images": [
+      "assets/images/ch-01/ch01-01.webp",
+      "assets/images/ch-01/ch01-02.webp",
+      "assets/images/ch-01/ch01-03.webp"
+    ]
+  }
+},
 ```
 
 
@@ -72,9 +76,9 @@ Un exemple d'objet chapitre, tel qu'il sera dans votre fichier JSON :
 L'API sera choisie au cours du mer. 11 nov. Pour l'instant, décrivez l'idée.
 
 - **Chapitre** : 5
-- **Genre de données souhaitées** : nombre de planètes habitables dans l'univers, population de la Terre
-- **Ce qu'elles racontent dans le récit** : nombre de planètes protégées par le Green Lantern corp, nombre d'humains protégés par le Green Lantern corp
-- **Pistes d'API, si vous en avez trouvé** : arcsecond.io
+- **Genre de données souhaitées** : La population totale de la Terre
+- **Ce qu'elles racontent dans le récit** : nombre d'humains protégés par le Green Lantern corp
+- **Pistes d'API, si vous en avez trouvé** : worldbank.org (https://api.worldbank.org/v2/country/WLD/indicator/SP.POP.TOTL?format=json&mrv=1)
 
 ## 7. L'inventaire des médias
 
