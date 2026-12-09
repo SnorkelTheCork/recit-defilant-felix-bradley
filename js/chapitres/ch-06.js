@@ -10,7 +10,7 @@ export function createMedia(chapter) {
         <h3>Anneaux de pouvoir </h3>
         <p>Arme standard d'un Green Lantern, l'anneau de pouvoir est contrôlé par la volonté de l'utilisateur. Il puise dans la volonté créée par les êtres sensibles à travers l'univers et collectée sur Oa dans la batterie de puissance centrale des Gardiens. </p>
         <p>L'anneau génère un uniforme de police standard, souvent modifié par les pensées individuelles du porteur, un champ de force, et confère à son utilisateur des capacités de vol. Les anneaux permettent la communication avec les coéquipiers d'un Lantern ainsi que l'accès aux systèmes de communication localisés (les téléphones portables, par exemple). Ils transforment également l'insigne du Lantern en une « sirène » clignotante lors d'une course-poursuite. Le pouvoir ultime de l'anneau est d'accorder à l'utilisateur la capacité de créer des constructions d'énergie verte sous n'importe quelle forme dictée par son esprit.</p>
-        <img class="ring" src="assets/images/ch-06/ch06_01.webp" alt="">
+        <img class="ring" src="assets/images/ch-06/ch06_01.webp" alt="image d'une bague de Green Lantern">
         <h3>Limitations des anneaux de pouvoir </h3>
         <p>Les anneaux de pouvoir contiennent une quantité limitée d'énergie et doivent être rechargés lorsque leur énergie est épuisée. En moyenne, cela équivaut à vingt-quatre heures, soit un jour terrestre. </p>
         <p>Une impureté dans l'anneau, causée par l'existence de l'entité de la peur nommée Parallax, empêche l'anneau d'une recrue d'affecter quoi que ce soit de jaune, tout en étant relié à une batterie de puissance. Lorsqu'un Green Lantern apprend à contrôler ses peurs, l'impureté jaune disparaît et l'anneau peut être utilisé librement. </p>
