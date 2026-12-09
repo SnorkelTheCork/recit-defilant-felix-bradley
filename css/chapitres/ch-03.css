@@ -8,6 +8,12 @@
     justify-content: center;
 }
 
+.ch3-p1-bg {
+    margin: 0;
+    padding: 0;
+    background-image: linear-gradient(#000, #113A4B);
+}
+
 .ch3-p1 {
     width: 75vw;
     margin: auto;
@@ -20,6 +26,7 @@
     display: flex;
     flex-direction: column;
     align-items: center;
+    background-image: linear-gradient(#113A4B, #49BFD7);
 }
 
 .ch3-p2-frame {
@@ -30,6 +37,7 @@
 .ch3-p3 {
     display: flex;
     justify-content: center;
+    background-image: linear-gradient(#49BFD7, #fff);
 }
 
 .ch3-p3-frame1 {
