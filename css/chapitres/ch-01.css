@@ -13,6 +13,7 @@
     display: flex;
     flex-direction: column;
     align-items: center;
+    background-image: linear-gradient(#000, #fff);
 }
 
 .ch1-p1-frame {
@@ -79,6 +80,12 @@
 .ch1-p6-frame {
     margin: 20px;
     width: 35vw;
+}
+
+.ch1-p7 {
+    margin: 0;
+    padding: 0;
+    background-image: linear-gradient(#fff, #000);
 }
 
 .ch1-p7-frame1 {

@@ -30,8 +30,10 @@ export function createMedia(chapter) {
         <img class="ch1-p6-frame" src="${chapter.contenu.images[12]}" alt="Green Lantern Chapitre 1 panneau 13">
         <img class="ch1-p6-frame" src="${chapter.contenu.images[13]}" alt="Green Lantern Chapitre 1 panneau 14">
       </div>
-      <img class="ch1-p7-frame1" src="${chapter.contenu.images[14]}" alt="Green Lantern Chapitre 1 panneau 15">
-      <img class="ch1-p7-frame2" src="${chapter.contenu.images[15]}" alt="Green Lantern Chapitre 1 panneau 16">
+      <div class="ch1-p7">
+        <img class="ch1-p7-frame1" src="${chapter.contenu.images[14]}" alt="Green Lantern Chapitre 1 panneau 15">
+        <img class="ch1-p7-frame2" src="${chapter.contenu.images[15]}" alt="Green Lantern Chapitre 1 panneau 16">
+      </div>
   `;
 }
 
