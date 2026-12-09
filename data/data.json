@@ -118,11 +118,27 @@
   "numero": 5,
   "titre": "Servir et protéger",
   "responsable": "Félix",
-  "texte": ["Premier paragraphe...", "Deuxième paragraphe..."],
+  
   "contenu": {
     "images": [
       "assets/images/ch-05/ch05-1.webp",
       "assets/images/ch-05/ch05-2.webp"
+    ],
+    "texte": [
+      "Green Lantern Corps",
+      "Émotion : Volonté.",
+      "Monde d'origine : Oa.",
+      "Histoire : Des milliards d'années plus tôt, les Gardiens ont recruté des milliers d'êtres à travers le cosmos pour former cette force de police intergalactique.",
+      "Pouvoirs : Capacité à surmonter une grande peur et à créer des constructions d'énergie pure à partir de la lumière verte, en plus d'offrir le vol, les champs de force, la communication et l'accès à la bibliothèque d'Oa.",
+      "Faiblesses : Vulnérabilité historique face à la couleur jaune (peur), nécessité de recharger l'anneau toutes les 24 heures (temps terrestre).",
+      "Les Gardiens de l'Univers",
+      "Bio : une race immortelle aussi ancienne que la vie elle-même, les gardiens de l'univers souhaitent une existence paisible et ordonnée pour tous les êtres vivants, ainsi que la poursuite de leurs propres agendas énigmatiques. Ils ne permettent jamais aux émotions d'infecter leurs pensées et leurs actions.",
+      "Les gardiens ont créé le green lantern corps, une force de police intergalactique qui patrouille maintenant les 3 600 secteurs spatiaux de l'univers. Chaque secteur est attribué à deux green lanterns, soit un total de 7 200 officiers.",
+      "Il y a actuellement neuf gardiens dans le conseil, quatre hommes et cinq femmes. Une femme a été laissée cicatrisée par sa récente rencontre avec l'anti-monitor.",
+      "Secteur spatial",
+      "Un secteur spatial est l'une des 3 600 unités territoriales de l'univers désignées par les gardiens. Chaque secteur est patrouillé par deux green lanterns. Chaque secteur a la forme d'un coin triangulaire et pointe vers oa. Par conséquent, un green lantern est en fait toujours dans son secteur lorsqu'il est sur oa.",
+      "Citadelle planétaire",
+      "La citadelle planétaire est la forteresse et la salle de réunion des gardiens. Elle contient une carte holographique de l'univers, leur permettant de localiser les perturbations et de suivre leurs green lanterns."
     ]
   }
 },
@@ -143,7 +159,6 @@
   "numero": 7,
   "titre": "La nuit la plus noire",
   "responsable": "Félix",
-  "texte": ["Premier paragraphe...", "Deuxième paragraphe..."],
   "contenu": {
     "images": [
       "assets/images/ch-07/ch07-1.webp",
@@ -152,6 +167,44 @@
       "assets/images/ch-07/ch07-4.webp",
       "assets/images/ch-07/ch07-5.webp",
       "assets/images/ch-07/ch07-6.webp"
+    ],
+    "texte": [
+      "Red Lantern Corps",
+      "Émotion : Rage.",
+      "Monde d'origine : Ysmault.",
+      "Histoire : Nés des survivants du massacre des Manhunters (l'ancienne police androïde des Gardiens) dans le Secteur 666, regroupés sous le nom des `Cinq Inversions` avec Atrocitus à leur tête pour détruire les Gardiens.",
+      "Pouvoirs : Le sang des membres est remplacé par un plasma ardent semblable à du napalm craché par la bouche. Le feu rouge brûle même dans le vide spatial.",
+      "Faiblesses : Incapables de penser clairement ou de raisonner (ils agissent comme des bêtes sauvages), guidés par la rage pure. La lumière bleue de l'espoir peut éteindre leur flamme.",
+      "Agent Orange",
+      "Émotion : Avarice.",
+      "Monde d'origine : Okaara, Système Vega.",
+      "Histoire : Représenté par Larfleeze (seul gardien survivant du pacte secret passé avec les Gardiens de l'Univers il y a des millénaires).",
+      "Pouvoirs : Capacité de créer des avatars orange constitués des êtres qu'il a tués, volant ainsi leur identité post-mortem.",
+      "Faiblesses : L'anneau orange ne peut pas drainer l'énergie d'un anneau bleu, et son utilisation entraîne une dépendance maladive et insatiable.",
+      "Sinestro Corps",
+      "Émotion : Peur.",
+      "Monde d'origine : Qward.",
+      "Histoire : Fondé par Sinestro (ancien Green Lantern banni dans l'Univers antimatière) après avoir rassemblé des milliers d'êtres les plus horribles et sadiques de l'univers pour imposer la terreur.",
+      "Pouvoirs : Similaires aux anneaux verts, mais alimentés par la peur pour façonner des constructions cauchemardesques.",
+      "Faiblesses : Perturbés par la proximité des Blue Lanterns ; partagent les mêmes contraintes de recharge.",
+      "Blue Lantern Corps",
+      "Émotion : Espoir.",
+      "Monde d'origine : Odym.",
+      "Histoire : Fondé par Ganthet et Sayd après leur bannissement des Gardiens pour avoir embrassé les émotions.",
+      "Pouvoirs : Leurs anneaux créent des constructions basées sur l'espoir d'autrui et peuvent transformer des soleils mourants en jeunes étoiles. Ils rechargent les anneaux verts et affaiblissent les anneaux jaunes.",
+      "Faiblesses : Sans la proximité d'un Green Lantern, leurs anneaux disposent de capacités très limitées (vol et protection de base).",
+      "Indigo Tribe",
+      "Émotion: Compassion",
+      "Monde d'origine : Inconnu.",
+      "Histoire et Pouvoirs : Une tribu mystérieuse dont l'existence demeure largement méconnue de l'univers. Leurs pouvoirs précis et faiblesses exactes ne sont pas encore détaillés à ce stade.",
+      "Pouvoirs: Inconnus",
+      "Faiblesses Inconnues",
+      "Star Sapphires",
+      "Émotion : Amour.",
+      "Monde d'origine : Zamaron.",
+      "Histoire : Une faction séparatiste de femelles Oan qui ont choisi d'embrasser l'amour plutôt de le rejeter, découvrant le cœur de lumière violette sur Zamaron et formant une armée dédiée à le répandre.",
+      "Pouvoirs : Les anneaux sondent le cœur pour révéler le plus grand amour de l'utilisateur, créant des liens vers des amours en danger pour leur porter secours.",
+      "Faiblesses : Le violet étant situé à l'extrémité du spectre émotionnel, les processus de pensée d'une Star Sapphire peuvent parfois s'en trouver altérés."
     ]
   }
 },
