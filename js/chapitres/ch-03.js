@@ -58,12 +58,12 @@ export function animate(section, chapter) {
       markers: false,
     },
   });
-  gsap.from(".ch3-p2", {
+  gsap.from(".ch3-p2-frame", {
     y: 50,
     opacity: 0,
     duration: 0.5,
     scrollTrigger: {
-      trigger: ".ch3-p2",
+      trigger: ".ch3-p2-frame",
       start: "top 100%",
       end: "top 40%",
       toggleActions: "none play none reset",
