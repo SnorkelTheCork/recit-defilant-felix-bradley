@@ -7,77 +7,77 @@ export function createMedia(chapter) {
   // Vos données : chapter.contenu (ex. chapter.contenu.sprite)
   return `
     <div class="ch7-1 ch07-red">
-        <div class="ch07-1-container-1">
-          <h3 class="ch07-title ch07-red-title">${chapter.contenu.texte[0]}</h3>
-          <p class="ch07-text ch07-red-text">${chapter.contenu.texte[1]}</p>
-          <p class="ch07-text ch07-red-text">${chapter.contenu.texte[2]}</p>
-        </div>
-        <div class="ch07-container-2">
-          <p class="ch07-text ch07-red-text">${chapter.contenu.texte[3]}</p>
-          <p class="ch07-text ch07-red-text">${chapter.contenu.texte[4]}</p>
-          <p class="ch07-text ch07-red-text">${chapter.contenu.texte[5]}</p>
-        </div>
+      <div class="ch07-1-container-1">
+        <h3 class="ch07-title ch07-red-title">${chapter.contenu.texte[0]}</h3>
+        <p class="ch07-text ch07-red-text">${chapter.contenu.texte[1]}</p>
+        <p class="ch07-text ch07-red-text">${chapter.contenu.texte[2]}</p>
       </div>
-      <div class="ch7-1 ch07-orange">
-        <div class="ch07-1-container-1">
-          <h3 class="ch07-title ch07-orange-title">${chapter.contenu.texte[6]}</h3>
-          <p class="ch07-text ch07-orange-text">${chapter.contenu.texte[7]}</p>
-          <p class="ch07-text ch07-orange-text">${chapter.contenu.texte[8]}</p>
-        </div>
-        <div class="ch07-container-2">
-          <p class="ch07-text ch07-orange-text">${chapter.contenu.texte[9]}</p>
-          <p class="ch07-text ch07-orange-text">${chapter.contenu.texte[10]}</p>
-          <p class="ch07-text ch07-orange-text">${chapter.contenu.texte[11]}</p>
-        </div>
+      <div class="ch07-container-2">
+        <p class="ch07-text ch07-red-text">${chapter.contenu.texte[3]}</p>
+        <p class="ch07-text ch07-red-text">${chapter.contenu.texte[4]}</p>
+        <p class="ch07-text ch07-red-text">${chapter.contenu.texte[5]}</p>
       </div>
-      <div class="ch7-1 ch07-yellow">
-        <div class="ch07-1-container-1">
-          <h3 class="ch07-title ch07-yellow-title">${chapter.contenu.texte[12]}</h3>
-          <p class="ch07-text ch07-yellow-text">${chapter.contenu.texte[13]}</p>
-          <p class="ch07-text ch07-yellow-text">${chapter.contenu.texte[14]}</p>
-        </div>
-        <div class="ch07-container-2">
-          <p class="ch07-text ch07-yellow-text">${chapter.contenu.texte[15]}</p>
-          <p class="ch07-text ch07-yellow-text">${chapter.contenu.texte[16]}</p>
-          <p class="ch07-text ch07-yellow-text">${chapter.contenu.texte[17]}</p>
-        </div>
+    </div>
+    <div class="ch7-1 ch07-orange">
+      <div class="ch07-1-container-1">
+        <h3 class="ch07-title ch07-orange-title">${chapter.contenu.texte[6]}</h3>
+        <p class="ch07-text ch07-orange-text">${chapter.contenu.texte[7]}</p>
+        <p class="ch07-text ch07-orange-text">${chapter.contenu.texte[8]}</p>
       </div>
-      <div class="ch7-1 ch07-blue">
-        <div class="ch07-1-container-1">
-          <h3 class="ch07-title ch07-blue-title">${chapter.contenu.texte[18]}</h3>
-          <p class="ch07-text ch07-blue-text">${chapter.contenu.texte[19]}</p>
-          <p class="ch07-text ch07-blue-text">${chapter.contenu.texte[20]}</p>
-        </div>
-        <div class="ch07-container-2">
-          <p class="ch07-text ch07-blue-text">${chapter.contenu.texte[21]}</p>
-          <p class="ch07-text ch07-blue-text">${chapter.contenu.texte[22]}</p>
-          <p class="ch07-text ch07-blue-text">${chapter.contenu.texte[23]}</p>
-        </div>
+      <div class="ch07-container-2">
+        <p class="ch07-text ch07-orange-text">${chapter.contenu.texte[9]}</p>
+        <p class="ch07-text ch07-orange-text">${chapter.contenu.texte[10]}</p>
+        <p class="ch07-text ch07-orange-text">${chapter.contenu.texte[11]}</p>
       </div>
-      <div class="ch7-1 ch07-indigo">
-        <div class="ch07-1-container-1">
-          <h3 class="ch07-title ch07-indigo-title">${chapter.contenu.texte[24]}</h3>
-          <p class="ch07-text ch07-indigo-text">${chapter.contenu.texte[25]}</p>
-          <p class="ch07-text ch07-indigo-text">${chapter.contenu.texte[26]}</p>
-        </div>
-        <div class="ch07-container-2">
-          <p class="ch07-text ch07-indigo-text">${chapter.contenu.texte[27]}</p>
-          <p class="ch07-text ch07-indigo-text">${chapter.contenu.texte[28]}</p>
-          <p class="ch07-text ch07-indigo-text">${chapter.contenu.texte[29]}</p>
-        </div>
+    </div>
+    <div class="ch7-1 ch07-yellow">
+      <div class="ch07-1-container-1">
+        <h3 class="ch07-title ch07-yellow-title">${chapter.contenu.texte[12]}</h3>
+        <p class="ch07-text ch07-yellow-text">${chapter.contenu.texte[13]}</p>
+        <p class="ch07-text ch07-yellow-text">${chapter.contenu.texte[14]}</p>
       </div>
-      <div class="ch7-1 ch07-violet">
-        <div class="ch07-1-container-1">
-          <h3 class="ch07-title ch07-violet-title">${chapter.contenu.texte[30]}</h3>
-          <p class="ch07-text ch07-violet-text">${chapter.contenu.texte[31]}</p>
-          <p class="ch07-text ch07-violet-text">${chapter.contenu.texte[32]}</p>
-        </div>
-        <div class="ch07-container-2">
-          <p class="ch07-text ch07-violet-text">${chapter.contenu.texte[33]}</p>
-          <p class="ch07-text ch07-violet-text">${chapter.contenu.texte[34]}</p>
-          <p class="ch07-text ch07-violet-text">${chapter.contenu.texte[35]}</p>
-        </div>
+      <div class="ch07-container-2">
+        <p class="ch07-text ch07-yellow-text">${chapter.contenu.texte[15]}</p>
+        <p class="ch07-text ch07-yellow-text">${chapter.contenu.texte[16]}</p>
+        <p class="ch07-text ch07-yellow-text">${chapter.contenu.texte[17]}</p>
       </div>
+    </div>
+    <div class="ch7-1 ch07-blue">
+      <div class="ch07-1-container-1">
+        <h3 class="ch07-title ch07-blue-title">${chapter.contenu.texte[18]}</h3>
+        <p class="ch07-text ch07-blue-text">${chapter.contenu.texte[19]}</p>
+        <p class="ch07-text ch07-blue-text">${chapter.contenu.texte[20]}</p>
+      </div>
+      <div class="ch07-container-2">
+        <p class="ch07-text ch07-blue-text">${chapter.contenu.texte[21]}</p>
+        <p class="ch07-text ch07-blue-text">${chapter.contenu.texte[22]}</p>
+        <p class="ch07-text ch07-blue-text">${chapter.contenu.texte[23]}</p>
+      </div>
+    </div>
+    <div class="ch7-1 ch07-indigo">
+      <div class="ch07-1-container-1">
+        <h3 class="ch07-title ch07-indigo-title">${chapter.contenu.texte[24]}</h3>
+        <p class="ch07-text ch07-indigo-text">${chapter.contenu.texte[25]}</p>
+        <p class="ch07-text ch07-indigo-text">${chapter.contenu.texte[26]}</p>
+      </div>
+      <div class="ch07-container-2">
+        <p class="ch07-text ch07-indigo-text">${chapter.contenu.texte[27]}</p>
+        <p class="ch07-text ch07-indigo-text">${chapter.contenu.texte[28]}</p>
+        <p class="ch07-text ch07-indigo-text">${chapter.contenu.texte[29]}</p>
+      </div>
+    </div>
+    <div class="ch7-1 ch07-violet">
+      <div class="ch07-1-container-1">
+        <h3 class="ch07-title ch07-violet-title">${chapter.contenu.texte[30]}</h3>
+        <p class="ch07-text ch07-violet-text">${chapter.contenu.texte[31]}</p>
+        <p class="ch07-text ch07-violet-text">${chapter.contenu.texte[32]}</p>
+      </div>
+      <div class="ch07-container-2">
+        <p class="ch07-text ch07-violet-text">${chapter.contenu.texte[33]}</p>
+        <p class="ch07-text ch07-violet-text">${chapter.contenu.texte[34]}</p>
+        <p class="ch07-text ch07-violet-text">${chapter.contenu.texte[35]}</p>
+      </div>
+    </div>
   `;
 }
 
