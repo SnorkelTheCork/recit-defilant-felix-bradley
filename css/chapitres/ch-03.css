@@ -8,6 +8,13 @@
     justify-content: center;
 }
 
+#chapitre03 h2 {
+    color:#fff ;
+    background-color: #000;
+    margin: 0;
+    padding: 20px;
+}
+
 .ch3-p1-bg {
     margin: 0;
     padding: 0;
