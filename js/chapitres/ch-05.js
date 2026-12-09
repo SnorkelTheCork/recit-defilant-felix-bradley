@@ -46,7 +46,9 @@ export function animate(section, chapter) {
     duration: 1.5,
     scrollTrigger: {
       trigger: ".ch5-1",
-      start: "top 40%",
+      start: "top 100%",
+      end: "top 40%",
+      toggleActions: "none play none reset",
       markers: false,
     },
   });
@@ -56,7 +58,9 @@ export function animate(section, chapter) {
     duration: 1.5,
     scrollTrigger: {
       trigger: ".ch5-2",
-      start: "top 40%",
+      start: "top 100%",
+      end: "top 40%",
+      toggleActions: "none play none reset",
       markers: false,
     },
   });
@@ -66,17 +70,21 @@ export function animate(section, chapter) {
     duration: 0.5,
     scrollTrigger: {
       trigger: ".ch05-1-container-1",
-      start: "top 40%",
+      start: "top 100%",
+      end: "top 40%",
+      toggleActions: "none play none reset",
       markers: false,
     },
   });
   gsap.from(".ch05-1-container-2", {
-    x: -50,
+    y: 50,
     opacity: 0,
     duration: 0.5,
     scrollTrigger: {
       trigger: ".ch05-1-container-2",
-      start: "top 90%",
+      start: "top 100%",
+      end: "top 90%",
+      toggleActions: "none play none reset",
       markers: false,
     },
   });
@@ -86,27 +94,33 @@ export function animate(section, chapter) {
     duration: 0.5,
     scrollTrigger: {
       trigger: ".ch05-2-1",
-      start: "top 40%",
+      start: "top 100%",
+      end: "top 40%",
+      toggleActions: "none play none reset",
       markers: false,
     },
   });
   gsap.from(".ch05-2-2", {
-    x: 50,
-    opacity: 0,
-    duration: 0.5,
-    scrollTrigger: {
-      trigger: ".ch05-2-2",
-      start: "top 50%",
-      markers: false,
-    },
-  });
-  gsap.from(".ch05-2-3", {
     y: 50,
     opacity: 0,
     duration: 0.5,
     scrollTrigger: {
+      trigger: ".ch05-2-2",
+      start: "top 100%",
+      end: "top 50%",
+      toggleActions: "none play none reset",
+      markers: false,
+    },
+  });
+  gsap.from(".ch05-2-3", {
+    x: -50,
+    opacity: 0,
+    duration: 0.5,
+    scrollTrigger: {
       trigger: ".ch05-2-3",
-      start: "top 60%",
+      start: "top 100%",
+      end: "top 60%",
+      toggleActions: "none play none reset",
       markers: false,
     },
   });
