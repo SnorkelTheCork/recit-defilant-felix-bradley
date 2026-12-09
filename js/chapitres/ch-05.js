@@ -40,6 +40,7 @@ export function createMedia(chapter) {
 // Appelée par main.js, une fois tout le HTML dans la page.
 // section : l'élément <section> de ce chapitre.
 export function animate(section, chapter) {
+  // section green lantern
   gsap.from(".ch5-1", {
     y: 50,
     opacity: 0,
@@ -52,6 +53,8 @@ export function animate(section, chapter) {
       markers: false,
     },
   });
+
+  // section gardiens de l'univers
   gsap.from(".ch5-2", {
     y: 50,
     opacity: 0,
@@ -64,6 +67,8 @@ export function animate(section, chapter) {
       markers: false,
     },
   });
+
+  // texte green lantern haut
   gsap.from(".ch05-1-container-1", {
     x: 50,
     opacity: 0,
@@ -76,6 +81,8 @@ export function animate(section, chapter) {
       markers: false,
     },
   });
+
+  // texte green lantern bas
   gsap.from(".ch05-1-container-2", {
     y: 50,
     opacity: 0,
@@ -88,6 +95,8 @@ export function animate(section, chapter) {
       markers: false,
     },
   });
+
+  // texte gardiens de l'univers haut
   gsap.from(".ch05-2-1", {
     x: -50,
     opacity: 0,
@@ -100,6 +109,8 @@ export function animate(section, chapter) {
       markers: false,
     },
   });
+
+  // texte gardiens de l'univers milieu
   gsap.from(".ch05-2-2", {
     y: 50,
     opacity: 0,
@@ -112,6 +123,8 @@ export function animate(section, chapter) {
       markers: false,
     },
   });
+
+  // texte gardiens de l'univers bas
   gsap.from(".ch05-2-3", {
     x: -50,
     opacity: 0,
@@ -124,6 +137,4 @@ export function animate(section, chapter) {
       markers: false,
     },
   });
-  // Cherchez vos éléments DANS la section :
-  // section.querySelector(".foret")
 }

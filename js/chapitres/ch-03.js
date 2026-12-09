@@ -46,6 +46,7 @@ export function createMedia(chapter) {
 // Appelée par main.js, une fois tout le HTML dans la page.
 // section : l'élément <section> de ce chapitre.
 export function animate(section, chapter) {
+  // frame 1
   gsap.from(".ch3-p1", {
     y: 50,
     opacity: 0,
@@ -58,6 +59,8 @@ export function animate(section, chapter) {
       markers: false,
     },
   });
+
+  // frame 2 à 4
   gsap.from(".ch3-p2-frame", {
     y: 50,
     opacity: 0,
@@ -121,7 +124,7 @@ export function animate(section, chapter) {
     },
   });
 
-
+  // frame 9
   gsap.from(".ch3-p4", {
     y: 50,
     opacity: 0,
@@ -134,6 +137,8 @@ export function animate(section, chapter) {
       markers: false,
     },
   });
+
+  // frame 10 11  
   gsap.from(".ch3-p5", {
     y: 50,
     opacity: 0,
@@ -146,6 +151,8 @@ export function animate(section, chapter) {
       markers: false,
     },
   });
+
+  // frame 12 à 14
   gsap.from(".ch3-p6", {
     y: 50,
     opacity: 0,
@@ -158,6 +165,8 @@ export function animate(section, chapter) {
       markers: false,
     },
   });
+
+  // frame 15 à 17
   gsap.from(".ch3-p7", {
     y: 50,
     opacity: 0,
@@ -170,6 +179,8 @@ export function animate(section, chapter) {
       markers: false,
     },
   });
+
+  // frame 18 19
   gsap.from(".ch3-p8", {
     y: 50,
     opacity: 0,
@@ -182,6 +193,8 @@ export function animate(section, chapter) {
       markers: false,
     },
   });
+
+  // frame 20
   gsap.from(".ch3-p9", {
     y: 50,
     opacity: 0,
@@ -194,6 +207,4 @@ export function animate(section, chapter) {
       markers: false,
     },
   });
-  // Cherchez vos éléments DANS la section :
-  // section.querySelector(".foret")
 }
