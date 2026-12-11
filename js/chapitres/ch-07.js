@@ -98,7 +98,7 @@ export function animate(section, chapter) {
     },
   });
 
-  // sectoin orange
+  // section orange
   gsap.from(".ch07-orange", {
     x: -50,
     opacity: 0,
