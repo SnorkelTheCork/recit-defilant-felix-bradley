@@ -37,6 +37,21 @@ export function createMedia(chapter) {
   `;
 }
 
+// js/chapitres/ch-05.js
+const API_URL = "https://api.worldbank.org/v2/country/WLD/indicator/SP.POP.TOTL?format=json&mrv=1";
+
+async function loadAPI() {
+  const response = await fetch(API_URL);
+  if (!response.ok) {
+    throw new Error("Info introuvable (" + response.status + ")");
+  }
+  const data = await response.json();
+  console.log(data);
+  return data[1].value;
+}
+
+//loadAPI()
+
 // Appelée par main.js, une fois tout le HTML dans la page.
 // section : l'élément <section> de ce chapitre.
 export function animate(section, chapter) {
