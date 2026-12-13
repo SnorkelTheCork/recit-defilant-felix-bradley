@@ -50,7 +50,9 @@ export function createMedia(chapter) {
         <div class="ch05-2-2">
           <h3 class="ch05-2-2-title">${chapter.contenu.texte[10]}</h3>
           <p class="ch05-2-2-text">${chapter.contenu.texte[11]}</p>
-          <p class="ch05-2-2-text" id="ch05-2-2-data"></p>
+          <p class="ch05-2-2-text>Lorem Ipsum</p>
+          <span class="ch05-2-2-text" id="ch05-2-2-data"></span>
+          <p class="ch05-2-2-text>Lorem Ipsum</p>
         </div>
         <div class="ch05-2-3">
           <h3 class="ch05-2-3-title">${chapter.contenu.texte[12]}</h3>

@@ -110,3 +110,10 @@
     display: inline-block;
     width: 30%;
 }
+
+/* style dataviz */
+
+.ch05-2-2-data {
+    font-family: "Bangers";
+    font-size: large;
+}
