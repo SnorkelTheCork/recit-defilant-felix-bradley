@@ -73,12 +73,10 @@ Un exemple d'objet chapitre, tel qu'il sera dans votre fichier JSON :
 
 ## 6. La dataviz
 
-L'API sera choisie au cours du mer. 11 nov. Pour l'instant, décrivez l'idée.
-
 - **Chapitre** : 5
 - **Genre de données souhaitées** : La population totale de la Terre
 - **Ce qu'elles racontent dans le récit** : nombre d'humains protégés par le Green Lantern corp
-- **Pistes d'API, si vous en avez trouvé** : worldbank.org (https://api.worldbank.org/v2/country/WLD/indicator/SP.POP.TOTL?format=json&mrv=1)
+- **Pistes d'API** : worldbank.org (https://api.worldbank.org/v2/country/WLD/indicator/SP.POP.TOTL?format=json)
 
 ## 7. L'inventaire des médias
 
