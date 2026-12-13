@@ -1,6 +1,28 @@
 // js/chapitres/ch-05.js
 // Chapitre 5 : responsable, Félix
 
+// js/chapitres/ch-05.js
+const API_URL = "https://api.worldbank.org/v2/country/WLD/indicator/SP.POP.TOTL?format=json";
+
+async function loadAPI() {
+  const response = await fetch(API_URL);
+  if (!response.ok) {
+    throw new Error("Info introuvable (" + response.status + ")");
+  }
+  const data = await response.json();
+  //console.log(data);
+  const worldPop = data[1][0].value;
+  console.log(worldPop);
+
+  let dataSection = document.getElementById("ch05-2-2-data");
+  dataSection.innerHTML = worldPop;
+  //document.querySelector("#ch05-2-2-data").innerHTML = worldPop;
+
+  return worldPop;
+}
+
+
+
 // Appelée par main.js pendant la construction de la section.
 // Retourne le HTML du média de ce chapitre.
 export function createMedia(chapter) {
@@ -28,6 +50,7 @@ export function createMedia(chapter) {
         <div class="ch05-2-2">
           <h3 class="ch05-2-2-title">${chapter.contenu.texte[10]}</h3>
           <p class="ch05-2-2-text">${chapter.contenu.texte[11]}</p>
+          <p class="ch05-2-2-text" id="ch05-2-2-data"></p>
         </div>
         <div class="ch05-2-3">
           <h3 class="ch05-2-3-title">${chapter.contenu.texte[12]}</h3>
@@ -37,26 +60,13 @@ export function createMedia(chapter) {
   `;
 }
 
-// js/chapitres/ch-05.js
-const API_URL = "https://api.worldbank.org/v2/country/WLD/indicator/SP.POP.TOTL?format=json";
-
-async function loadAPI() {
-  const response = await fetch(API_URL);
-  if (!response.ok) {
-    throw new Error("Info introuvable (" + response.status + ")");
-  }
-  const data = await response.json();
-  //console.log(data);
-  const worldPop = data[1][0].value;
-  console.log(worldPop);
-  return worldPop;
-}
-
-loadAPI()
 
 // Appelée par main.js, une fois tout le HTML dans la page.
 // section : l'élément <section> de ce chapitre.
 export function animate(section, chapter) {
+  // load la donnée de l'API
+  loadAPI()
+
   // section green lantern
   gsap.from(".ch5-1", {
     y: 50,
