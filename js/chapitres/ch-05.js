@@ -38,7 +38,7 @@ export function createMedia(chapter) {
 }
 
 // js/chapitres/ch-05.js
-const API_URL = "https://api.worldbank.org/v2/country/WLD/indicator/SP.POP.TOTL?format=json&mrv=1";
+const API_URL = "https://api.worldbank.org/v2/country/WLD/indicator/SP.POP.TOTL?format=json";
 
 async function loadAPI() {
   const response = await fetch(API_URL);
@@ -46,11 +46,13 @@ async function loadAPI() {
     throw new Error("Info introuvable (" + response.status + ")");
   }
   const data = await response.json();
-  console.log(data);
-  return data[1].value;
+  //console.log(data);
+  const worldPop = data[1][0].value;
+  console.log(worldPop);
+  return worldPop;
 }
 
-//loadAPI()
+loadAPI()
 
 // Appelée par main.js, une fois tout le HTML dans la page.
 // section : l'élément <section> de ce chapitre.
