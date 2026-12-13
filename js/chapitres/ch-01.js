@@ -160,6 +160,4 @@ export function animate(section, chapter) {
       markers: false,
     },
   });
-  // Cherchez vos éléments DANS la section :
-  // section.querySelector(".--")
 }

@@ -1,6 +1,28 @@
 // js/chapitres/ch-05.js
 // Chapitre 5 : responsable, Félix
 
+// js/chapitres/ch-05.js
+const API_URL = "https://api.worldbank.org/v2/country/WLD/indicator/SP.POP.TOTL?format=json";
+
+async function loadAPI() {
+  const response = await fetch(API_URL);
+  if (!response.ok) {
+    throw new Error("Info introuvable (" + response.status + ")");
+  }
+  const data = await response.json();
+  //console.log(data);
+  const worldPop = data[1][0].value;
+  console.log(worldPop);
+
+  let dataSection = document.getElementById("ch05-2-2-data");
+  dataSection.innerHTML = worldPop;
+  //document.querySelector("#ch05-2-2-data").innerHTML = worldPop;
+
+  return worldPop;
+}
+
+
+
 // Appelée par main.js pendant la construction de la section.
 // Retourne le HTML du média de ce chapitre.
 export function createMedia(chapter) {
@@ -28,6 +50,9 @@ export function createMedia(chapter) {
         <div class="ch05-2-2">
           <h3 class="ch05-2-2-title">${chapter.contenu.texte[10]}</h3>
           <p class="ch05-2-2-text">${chapter.contenu.texte[11]}</p>
+          <p class="ch05-2-2-text>Lorem Ipsum</p>
+          <span class="ch05-2-2-text" id="ch05-2-2-data"></span>
+          <p class="ch05-2-2-text>Lorem Ipsum</p>
         </div>
         <div class="ch05-2-3">
           <h3 class="ch05-2-3-title">${chapter.contenu.texte[12]}</h3>
@@ -37,9 +62,14 @@ export function createMedia(chapter) {
   `;
 }
 
+
 // Appelée par main.js, une fois tout le HTML dans la page.
 // section : l'élément <section> de ce chapitre.
 export function animate(section, chapter) {
+  // load la donnée de l'API
+  loadAPI()
+
+  // section green lantern
   gsap.from(".ch5-1", {
     y: 50,
     opacity: 0,
@@ -52,6 +82,8 @@ export function animate(section, chapter) {
       markers: false,
     },
   });
+
+  // section gardiens de l'univers
   gsap.from(".ch5-2", {
     y: 50,
     opacity: 0,
@@ -64,6 +96,8 @@ export function animate(section, chapter) {
       markers: false,
     },
   });
+
+  // texte green lantern haut
   gsap.from(".ch05-1-container-1", {
     x: 50,
     opacity: 0,
@@ -76,6 +110,8 @@ export function animate(section, chapter) {
       markers: false,
     },
   });
+
+  // texte green lantern bas
   gsap.from(".ch05-1-container-2", {
     y: 50,
     opacity: 0,
@@ -88,6 +124,8 @@ export function animate(section, chapter) {
       markers: false,
     },
   });
+
+  // texte gardiens de l'univers haut
   gsap.from(".ch05-2-1", {
     x: -50,
     opacity: 0,
@@ -100,6 +138,8 @@ export function animate(section, chapter) {
       markers: false,
     },
   });
+
+  // texte gardiens de l'univers milieu
   gsap.from(".ch05-2-2", {
     y: 50,
     opacity: 0,
@@ -112,6 +152,8 @@ export function animate(section, chapter) {
       markers: false,
     },
   });
+
+  // texte gardiens de l'univers bas
   gsap.from(".ch05-2-3", {
     x: -50,
     opacity: 0,
@@ -124,6 +166,4 @@ export function animate(section, chapter) {
       markers: false,
     },
   });
-  // Cherchez vos éléments DANS la section :
-  // section.querySelector(".foret")
 }

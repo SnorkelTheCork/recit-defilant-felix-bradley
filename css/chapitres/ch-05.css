@@ -96,7 +96,7 @@
     border-color: #000000;
     border-width: 1px;
     display: inline-block;
-    width: 30%;
+    width: 40%;
 }
 
 .ch05-2-3 {
@@ -109,4 +109,11 @@
     border-width: 1px;
     display: inline-block;
     width: 30%;
+}
+
+/* style dataviz */
+
+.ch05-2-2-data {
+    font-family: "Bangers";
+    font-size: large;
 }
