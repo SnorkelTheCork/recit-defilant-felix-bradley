@@ -50,7 +50,11 @@ export function createMedia(chapter) {
         <div class="ch05-2-2">
           <h3 class="ch05-2-2-title">${chapter.contenu.texte[10]}</h3>
           <p class="ch05-2-2-text">${chapter.contenu.texte[11]}</p>
-          <p class="ch05-2-2-text">${chapter.contenu.texte[14]}<span class="ch05-2-2-text" id="ch05-2-2-data"></span>${chapter.contenu.texte[15]}</p>
+          <p class="ch05-2-2-text">
+            ${chapter.contenu.texte[14]}
+            <span class="ch05-2-2-text" id="ch05-2-2-data"></span>
+            ${chapter.contenu.texte[15]}
+          </p>
         </div>
         <div class="ch05-2-3">
           <h3 class="ch05-2-3-title">${chapter.contenu.texte[12]}</h3>
@@ -146,6 +150,19 @@ export function animate(section, chapter) {
       trigger: ".ch05-2-2",
       start: "top 100%",
       end: "top 50%",
+      toggleActions: "none play none reset",
+      markers: false,
+    },
+  });
+
+  gsap.from("#ch05-2-2-data", {
+    y: 50,
+    opacity: 0,
+    duration: 1,
+    scrollTrigger: {
+      trigger: "#ch05-2-2-data",
+      start: "top 100%",
+      end: "top 60%",
       toggleActions: "none play none reset",
       markers: false,
     },
