@@ -6,6 +6,12 @@
 ## lien Figjam
 https://www.figma.com/board/hROK2SYMKJxDjwXYth5wpm/Untitled?node-id=0-1&t=gRIVQjrXyKMCFucb-0
 
+## QA croisée
+
+- Dépôt testé : https://github.com/Alexis-Guilbault/recit-defilant-alexis-pablo
+- Récit testé : https://alexis-guilbault.github.io/recit-defilant-alexis-pablo/
+- Mon rapport de tests croisés : https://github.com/Alexis-Guilbault/recit-defilant-alexis-pablo/issues/14
+
 ## Questions bloc 1
 ### Qu'est-ce que j'ai accompli depuis le dernier bloc?
 J'ai trouvé un API que l'on pourrait utiliser, j'ai planifié à quoi pourrait ressembler la structure du JSON.

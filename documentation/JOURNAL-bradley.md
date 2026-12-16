@@ -49,6 +49,12 @@ De terminer d'animer mes médias.
 ## Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
 Je n'ai pas utilisé de l'IA.
 
+## QA croisée (QA que j'ai fait du récit d'une autre équipe)
+
+- Dépôt testé (Dépot GitHub du récit de l'autre équipe) : https://github.com/Amelieve/recit-defilant-amelie-stanley
+- Récit testé (Site web live du récit de l'autre équipe) : https://amelieve.github.io/recit-defilant-amelie-stanley/
+- Mon rapport de tests croisés : https://github.com/Amelieve/recit-defilant-amelie-stanley/issues/13
+
 # Techniques: Pin et Composant Vue.
 J'aimerais utiliser le Pin pour ajouter des effets à des images et le Composant Vue pour aider les lecteurs à se repèrer.
 
