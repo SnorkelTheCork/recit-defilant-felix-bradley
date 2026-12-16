@@ -19,6 +19,9 @@
     align-items: center;
     justify-content: space-between;
     flex-direction: column;
+    position: relative;
+    overflow: clip;
+    view-timeline-name: --parallax;
 }
 
 .ch07-container-1 {
@@ -35,12 +38,14 @@
     align-items: center;
     justify-content: center;
     flex-direction: row;
+    z-index: 2;
 }
 
 .ch07-title {
     padding: 10px;
     display: inline-block;
     width: 200px;
+    z-index: 2;
 }
 
 .ch07-text {
@@ -53,10 +58,10 @@
 /* styles individuels */
 
 .ch07-red {
-    background-image: url('../../assets/images/ch-07/ch07-1-bg.webp');
+    /*background-image: url('../../assets/images/ch-07/ch07-1-bg.webp');
     background-position: center;
     background-repeat: no-repeat;
-    background-size: cover;
+    background-size: cover;*/
     color: #ffffff;
 }
 
@@ -77,10 +82,11 @@
 }
 
 .ch07-orange {
-    background-image: url('../../assets/images/ch-07/ch07-2-bg.webp');
+    /*background-image: url('../../assets/images/ch-07/ch07-2-bg.webp');
     background-position: center;
     background-repeat: no-repeat;
-    background-size: cover;
+    background-size: cover;*/
+    color: #000000;
 }
 
 .ch07-orange-title {
@@ -100,10 +106,10 @@
 }
 
 .ch07-yellow {
-    background-image: url('../../assets/images/ch-07/ch07-3-bg.webp');
+    /*background-image: url('../../assets/images/ch-07/ch07-3-bg.webp');
     background-position: 50% 30%;
     background-repeat: no-repeat;
-    background-size: cover;
+    background-size: cover;*/
     color: #ffffff;
 }
 
@@ -124,10 +130,10 @@
 }
 
 .ch07-blue {
-    background-image: url('../../assets/images/ch-07/ch07-4-bg.webp');
+    /*background-image: url('../../assets/images/ch-07/ch07-4-bg.webp');
     background-position: 50% 15%;
     background-repeat: no-repeat;
-    background-size: cover;
+    background-size: cover;*/
     color: #ffffff;
 }
 
@@ -148,10 +154,11 @@
 }
 
 .ch07-indigo {
-    background-image: url('../../assets/images/ch-07/ch07-5-bg.webp');
+    /*background-image: url('../../assets/images/ch-07/ch07-5-bg.webp');
     background-position: 50% 15%;
     background-repeat: no-repeat;
-    background-size: cover;
+    background-size: cover;*/
+    color: #000000;
 }
 
 .ch07-indigo-title {
@@ -171,10 +178,11 @@
 }
 
 .ch07-violet {
-    background-image: url('../../assets/images/ch-07/ch07-6-bg.webp');
+    /*background-image: url('../../assets/images/ch-07/ch07-6-bg.webp');
     background-position: center;
     background-repeat: no-repeat;
-    background-size: cover;
+    background-size: cover;*/
+    color: #000000;
 }
 
 .ch07-violet-title {
@@ -191,4 +199,23 @@
     border-style: solid;
     border-color: #D474C7;
     border-width: 1px;
+}
+
+/* animation parallax*/
+
+.ch07-bg {
+    position: absolute;
+    top: -25%;
+    bottom: -25%;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: -1;
+    animation: parallax linear both;
+    animation-timeline: --parallax;
+}
+
+@keyframes parallax {
+  from { transform: translateY(-25%); }
+  to   { transform: translateY(25%); }
 }

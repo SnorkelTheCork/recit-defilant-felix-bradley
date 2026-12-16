@@ -11,6 +11,7 @@ export function createMedia(chapter) {
         <h3 class="ch07-title ch07-red-title">${chapter.contenu.texte[0]}</h3>
         <p class="ch07-text ch07-red-text">${chapter.contenu.texte[1]}</p>
         <p class="ch07-text ch07-red-text">${chapter.contenu.texte[2]}</p>
+        <img class="ch07-bg" src="${chapter.contenu.images[0]}">
       </div>
       <div class="ch07-container-2">
         <p class="ch07-text ch07-red-text">${chapter.contenu.texte[3]}</p>
@@ -23,6 +24,7 @@ export function createMedia(chapter) {
         <h3 class="ch07-title ch07-orange-title">${chapter.contenu.texte[6]}</h3>
         <p class="ch07-text ch07-orange-text">${chapter.contenu.texte[7]}</p>
         <p class="ch07-text ch07-orange-text">${chapter.contenu.texte[8]}</p>
+        <img class="ch07-bg" src="${chapter.contenu.images[1]}">
       </div>
       <div class="ch07-container-2">
         <p class="ch07-text ch07-orange-text">${chapter.contenu.texte[9]}</p>
@@ -35,6 +37,7 @@ export function createMedia(chapter) {
         <h3 class="ch07-title ch07-yellow-title">${chapter.contenu.texte[12]}</h3>
         <p class="ch07-text ch07-yellow-text">${chapter.contenu.texte[13]}</p>
         <p class="ch07-text ch07-yellow-text">${chapter.contenu.texte[14]}</p>
+        <img class="ch07-bg" src="${chapter.contenu.images[2]}">
       </div>
       <div class="ch07-container-2">
         <p class="ch07-text ch07-yellow-text">${chapter.contenu.texte[15]}</p>
@@ -47,6 +50,7 @@ export function createMedia(chapter) {
         <h3 class="ch07-title ch07-blue-title">${chapter.contenu.texte[18]}</h3>
         <p class="ch07-text ch07-blue-text">${chapter.contenu.texte[19]}</p>
         <p class="ch07-text ch07-blue-text">${chapter.contenu.texte[20]}</p>
+        <img class="ch07-bg" src="${chapter.contenu.images[3]}">
       </div>
       <div class="ch07-container-2">
         <p class="ch07-text ch07-blue-text">${chapter.contenu.texte[21]}</p>
@@ -59,6 +63,7 @@ export function createMedia(chapter) {
         <h3 class="ch07-title ch07-indigo-title">${chapter.contenu.texte[24]}</h3>
         <p class="ch07-text ch07-indigo-text">${chapter.contenu.texte[25]}</p>
         <p class="ch07-text ch07-indigo-text">${chapter.contenu.texte[26]}</p>
+        <img class="ch07-bg" src="${chapter.contenu.images[4]}">
       </div>
       <div class="ch07-container-2">
         <p class="ch07-text ch07-indigo-text">${chapter.contenu.texte[27]}</p>
@@ -71,6 +76,7 @@ export function createMedia(chapter) {
         <h3 class="ch07-title ch07-violet-title">${chapter.contenu.texte[30]}</h3>
         <p class="ch07-text ch07-violet-text">${chapter.contenu.texte[31]}</p>
         <p class="ch07-text ch07-violet-text">${chapter.contenu.texte[32]}</p>
+        <img class="ch07-bg" src="${chapter.contenu.images[5]}">
       </div>
       <div class="ch07-container-2">
         <p class="ch07-text ch07-violet-text">${chapter.contenu.texte[33]}</p>

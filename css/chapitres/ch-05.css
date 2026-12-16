@@ -113,7 +113,8 @@
 
 /* style dataviz */
 
-.ch05-2-2-data {
+#ch05-2-2-data {
     font-family: "Bangers";
-    font-size: large;
+    font-size: 24px;
+    color: #44A32C;
 }
