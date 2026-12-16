@@ -111,3 +111,10 @@
     transform: translate(-50%, 0px);
 }
 
+/* responsive */
+
+@media screen and (max-width: 600px) {
+    .ch1-p3-frame {
+        margin: 0;
+    }
+}
