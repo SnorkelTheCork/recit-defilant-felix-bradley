@@ -19,3 +19,15 @@ https://www.krea.ai/apps/edit/remove-text
 | | 6 | Mythology: The DC Comics Art of Alex Ross, Green Lantern/Sinestro Corps Secret Files | Chip Kidd, Geoff Johns | | Oui |
 | | 7 | Blackest Night: Tales of the Corps | Geoff Johns | | Oui |
 | | 8 | Green Lantern 80th Anniversary 100-Page Super Spectacular (2020) | Plusieurs | | Oui |
+
+## Où trouver quoi
+
+| Élément | Chapitre | Fichier et ligne | Qui |
+|---|---|---|---|
+| La dataviz et l'appel à l'API | 5 | ch-05.js ligne 5 à 22 et 72 | Félix |
+| L'extension GSAP | | | |
+| Le moment surprenant | 7 | ch-17.css ligne 24 et 218 à 235 | Félix |
+| Le navigateur de chapitres (Vue) | récit complet | navigation.js et main.js ligne 25 | Bradley |
+| La barre de progression (Vue) | récit complet | progression.js et main.js ligne 26 | Félix |
+| Le média animable de chacun | | | |
+| Le mouvement réduit | récit complet | fichers js des chapitres au début des fonctions animate | Félix et Bradley |
