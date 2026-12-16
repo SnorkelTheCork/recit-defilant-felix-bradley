@@ -118,3 +118,40 @@
     font-size: 24px;
     color: #44A32C;
 }
+
+/* responsive */
+
+@media screen and (max-width: 600px) {
+    .ch5-1 {
+        margin: 0;
+        padding: 0;
+        width: 100vw;
+    }
+
+    .ch05-1-text {
+        margin: 1vw;
+    }
+
+    .ch05-1-title {
+        margin: 1vw;
+    }
+
+    .ch5-2 {
+        margin: 0;
+        padding: 0;
+        width: 100vw;
+        height: auto;
+    }
+
+    .ch05-2-1 {
+        width: 80vw;
+    }
+
+    .ch05-2-2 {
+        width: 80vw;
+    }
+
+    .ch05-2-3 {
+        width: 80vw;
+    }
+}

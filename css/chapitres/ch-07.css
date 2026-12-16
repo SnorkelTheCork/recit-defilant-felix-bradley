@@ -168,7 +168,6 @@
         background-repeat: no-repeat;
         background-size: cover;
     }
-    
     color: #000000;
 }
 
@@ -195,7 +194,6 @@
         background-repeat: no-repeat;
         background-size: cover;
     }
-    
     color: #000000;
 }
 
@@ -229,11 +227,37 @@
     animation-timeline: --parallax;
 }
 
-
 @media (prefers-reduced-motion: no-preference) {
     @keyframes parallax {
         from { transform: translateY(-25%); }
         to   { transform: translateY(25%); }
     }
 }
-    
+
+/* responsive */
+
+@media screen and (max-width: 600px) {
+    .ch7-1 {
+        margin: 1vw;
+        padding: 1vw;
+        height: 500px;
+        width: 95vw;
+    }
+
+    .ch07-1-container-1 {
+        margin: 0;
+    }
+
+    .ch07-1-container-2 {
+        margin: 0;
+    }
+
+    .ch07-title {
+        margin: 0;
+        width: auto;
+    }
+
+    .ch07-text {
+        margin: 0;
+    }
+}
