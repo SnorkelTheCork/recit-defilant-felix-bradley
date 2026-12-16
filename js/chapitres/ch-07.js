@@ -11,6 +11,7 @@ export function createMedia(chapter) {
         <h3 class="ch07-title ch07-red-title">${chapter.contenu.texte[0]}</h3>
         <p class="ch07-text ch07-red-text">${chapter.contenu.texte[1]}</p>
         <p class="ch07-text ch07-red-text">${chapter.contenu.texte[2]}</p>
+        <img class="ch07-red-bg" src="assets/images/ch-07/ch07-1-bg.webp">
       </div>
       <div class="ch07-container-2">
         <p class="ch07-text ch07-red-text">${chapter.contenu.texte[3]}</p>
