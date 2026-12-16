@@ -75,3 +75,16 @@ Intégrer l'API et finir d'intégrer le texte.
 
 ### Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
 Je n'ai pas utilisé de IA.
+
+## Bilan final
+### Mon plus grand défi dans ce projet et comment je l'ai surmonté.
+L'intégration de la phase 2. J'ai réussi en suivant les étapes attentivement et en analysant du code similaire dans d'autres projets.
+
+### Ma plus grande fierté personnelle (un chapitre, une animation, un bout de code), et pourquoi.
+L'animation en parallaxe du chapitre 7. J'ai réussi à créer un effet de parallaxe dans le background sans affecter les éléments qui se retrouvent par dessus le background, et lorsque le prefer reduced motion est active, la façon que l'image est affiché change d'une balise img à un background-image.
+
+### Notre collaboration : une chose qui a bien marché en équipe, et une chose que je ferais autrement.
+La distribution des chapitres étaient bien, il n'y a eu aucun conflits lors des merge et on a eu tout les deux une part égale de travail. Ce que je ferais autrement c'est de choisir un thème que tout les membres de l'équipe connaissent puisque je n'était pas très familier avec le thème choisi et donc Bradley à du faire le moodboard, le scénarimage et le contenu seul.
+
+### Ce que j'ai appris dans ce projet et que je vais réutiliser.
+J'ai appris à coordonner un projet à plusieurs sur le même repositry git sans causer de conflits de merge.
