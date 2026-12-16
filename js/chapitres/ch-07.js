@@ -90,87 +90,93 @@ export function createMedia(chapter) {
 // Appelée par main.js, une fois tout le HTML dans la page.
 // section : l'élément <section> de ce chapitre.
 export function animate(section, chapter) {
-  // section rouge
-  gsap.from(".ch07-red", {
-    y: 50,
-    opacity: 0,
-    duration: 1.5,
-    scrollTrigger: {
-      trigger: ".ch07-red",
-      start: "top 100%",
-      end: "top 40%",
-      toggleActions: "none play none reset",
-      markers: false,
-    },
-  });
+  const mm = gsap.matchMedia();
 
-  // section orange
-  gsap.from(".ch07-orange", {
-    x: -50,
-    opacity: 0,
-    duration: 1.5,
-    scrollTrigger: {
-      trigger: ".ch07-orange",
-      start: "top 100%",
-      end: "top 40%",
-      toggleActions: "none play none reset",
-      markers: false,
-    },
-  });
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    // section rouge
+    gsap.from(".ch07-red", {
+      y: 50,
+      opacity: 0,
+      duration: 1.5,
+      scrollTrigger: {
+        trigger: ".ch07-red",
+        start: "top 100%",
+        end: "top 40%",
+        toggleActions: "none play none reset",
+        markers: false,
+      },
+    });
 
-  // section jaune
-  gsap.from(".ch07-yellow", {
-    y: 50,
-    opacity: 0,
-    duration: 1.5,
-    scrollTrigger: {
-      trigger: ".ch07-yellow",
-      start: "top 100%",
-      end: "top 40%",
-      toggleActions: "none play none reset",
-      markers: false,
-    },
-  });
+    // section orange
+    gsap.from(".ch07-orange", {
+      x: -50,
+      opacity: 0,
+      duration: 1.5,
+      scrollTrigger: {
+        trigger: ".ch07-orange",
+        start: "top 100%",
+        end: "top 40%",
+        toggleActions: "none play none reset",
+        markers: false,
+      },
+    });
 
-  // section bleue
-  gsap.from(".ch07-blue", {
-    x: -50,
-    opacity: 0,
-    duration: 1.5,
-    scrollTrigger: {
-      trigger: ".ch07-blue",
-      start: "top 100%",
-      end: "top 40%",
-      toggleActions: "none play none reset",
-      markers: false,
-    },
-  });
+    // section jaune
+    gsap.from(".ch07-yellow", {
+      y: 50,
+      opacity: 0,
+      duration: 1.5,
+      scrollTrigger: {
+        trigger: ".ch07-yellow",
+        start: "top 100%",
+        end: "top 40%",
+        toggleActions: "none play none reset",
+        markers: false,
+      },
+    });
 
-  // section indigo
-  gsap.from(".ch07-indigo", {
-    y: 50,
-    opacity: 0,
-    duration: 1.5,
-    scrollTrigger: {
-      trigger: ".ch07-indigo",
-      start: "top 100%",
-      end: "top 40%",
-      toggleActions: "none play none reset",
-      markers: false,
-    },
-  });
+    // section bleue
+    gsap.from(".ch07-blue", {
+      x: -50,
+      opacity: 0,
+      duration: 1.5,
+      scrollTrigger: {
+        trigger: ".ch07-blue",
+        start: "top 100%",
+        end: "top 40%",
+        toggleActions: "none play none reset",
+        markers: false,
+      },
+    });
 
-  // section mauve
-  gsap.from(".ch07-violet", {
-    x: -50,
-    opacity: 0,
-    duration: 1.5,
-    scrollTrigger: {
-      trigger: ".ch07-violet",
-      start: "top 100%",
-      end: "top 40%",
-      toggleActions: "none play none reset",
-      markers: false,
-    },
+    // section indigo
+    gsap.from(".ch07-indigo", {
+      y: 50,
+      opacity: 0,
+      duration: 1.5,
+      scrollTrigger: {
+        trigger: ".ch07-indigo",
+        start: "top 100%",
+        end: "top 40%",
+        toggleActions: "none play none reset",
+        markers: false,
+      },
+    });
+
+    // section mauve
+    gsap.from(".ch07-violet", {
+      x: -50,
+      opacity: 0,
+      duration: 1.5,
+      scrollTrigger: {
+        trigger: ".ch07-violet",
+        start: "top 100%",
+        end: "top 40%",
+        toggleActions: "none play none reset",
+        markers: false,
+      },
+    });
   });
+  
+  
 }
