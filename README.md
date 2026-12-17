@@ -14,11 +14,11 @@ https://www.krea.ai/apps/edit/remove-text
 
 | Média | Chapitre | Source | Auteur | Licence | Modifié? |
 |---|---|---|---|---|---|
-| L'entierte des chapitres 1-4 | 1-4 | Green Lantern Secret Origin (2008) | Geoff Johns | DC Comics | Oui |
-| L'entierte du chapitres 5 | 5 | Green Lantern/Sinestro Corps Secret Files, Blackest Night: Tales of the Corps | Geoff Johns | DC Comics | Oui |
-| L'entierte du chapitres 6 | 6 | Mythology: The DC Comics Art of Alex Ross, Green Lantern/Sinestro Corps Secret Files | Chip Kidd, Geoff Johns | DC Comics | Oui |
-| L'entierte du chapitres 7 | 7 | Blackest Night: Tales of the Corps | Geoff Johns | DC Comics | Oui |
-| L'entierte du chapitres 8 | 8 | Green Lantern 80th Anniversary 100-Page Super Spectacular (2020), JLA: Liberty and Justice | Plusieurs | DC Comics | Oui |
+| L’ensemble des chapitres 1-4 | 1-4 | Green Lantern Secret Origin (2008) | Geoff Johns | DC Comics | Oui |
+| L’ensemble du chapitres 5 | 5 | Green Lantern/Sinestro Corps Secret Files, Blackest Night: Tales of the Corps | Geoff Johns | DC Comics | Oui |
+| L’ensemble du chapitres 6 | 6 | Mythology: The DC Comics Art of Alex Ross, Green Lantern/Sinestro Corps Secret Files | Chip Kidd, Geoff Johns | DC Comics | Oui |
+| L’ensemble du chapitres 7 | 7 | Blackest Night: Tales of the Corps | Geoff Johns | DC Comics | Oui |
+| L’ensemble du chapitres 8 | 8 | Green Lantern 80th Anniversary 100-Page Super Spectacular (2020), JLA: Liberty and Justice | Plusieurs | DC Comics | Oui |
 
 ## Où trouver quoi
 
