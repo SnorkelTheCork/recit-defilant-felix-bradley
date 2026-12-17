@@ -22,9 +22,9 @@ Le récit commence avec la façon dont les Gardiens ont créé le premier anneau
 | # | Titre | Ce que le chapitre raconte | Animation signature | Technique | Médias | Responsable |
 |---|---|---|---|---|---|---|
 | 1 | Vol d'essai. | Tout d’abord, on voit la mort du père de Hal Jordan. | fade-in des cases | gsap scrollTrigger | images webp chapitre 1 | Félix |
-| 2 | Comme lui. | On voit Hal devenir pilote, tout comme son père. | | | | Bradley |
+| 2 | Comme lui. | On voit Hal devenir pilote, tout comme son père. | fade-in des cases | gsap scrollTrigger | images chapitre 2 | Bradley |
 | 3 | Passer le flambeau. | On découvre le crash d’Abin Sur sur Terre et sa rencontre avec Hal. | fade-in des cases | gsap scrollTrigger | images webp chapitre 3 | Félix |
-| 4 | Premier vol. | On voit Hal accepter l’anneau et devenir un Green Lantern. | | | | Bradley |
+| 4 | Premier vol. | On voit Hal accepter l’anneau et devenir un Green Lantern. | fade-in des cases | gsap scrollTrigger | images chapitre 4 | Bradley |
 | 5 | Servir et protéger. | On apprend combien il y a de Green Lanterns, combien il existe de secteurs et combien de planètes ils doivent protéger. | fade-in des textes, dataviz | gsap scrollTrigger, API externe | images webp chapitre 5, textes dans le fichier json, API externe | Félix |
 | 6 | Feu vert. | Nous découvrons quels pouvoirs possède un Green Lantern et comment il les utilise. | extension splitText | gsap scrollTrigger | contour symbol Green Lantern | Bradley |
 | 7 | La Nuit la plus noire. | Nous en apprenons davantage sur les ennemis du Corps des Green Lantern et sur les prophéties dangereuses. | parallax, fade-in | gsap scrollTrigger, animation scroll css | images webp chapitre 7, textes dans le fichier json | Félix |
