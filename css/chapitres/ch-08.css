@@ -163,3 +163,20 @@ p {
     color: chartreuse;
     opacity: 0;
 }
+
+@media screen and (max-width: 600px) {
+    .gl_team {
+        height: auto;
+        max-width: 100vw;
+    }
+
+    .membres {
+        height: auto;
+        max-width: 100vw;
+    }
+
+    .fin {
+        height: auto;
+        max-width: 100vw;
+    }
+}

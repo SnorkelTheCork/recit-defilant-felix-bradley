@@ -106,3 +106,25 @@ img {
     width: 95vw;
     height: 100vh;
 }
+
+@media screen and (max-width: 600px) {
+    .ch02-p1 {
+        height: auto;
+        width: 100vw;
+    }
+
+    .ch02-p2 {
+        height: auto;
+        width: 100vw;
+    }
+
+    .ch02-p3 {
+        height: auto;
+        width: 100vw;
+    }
+
+    .ch02-p4 {
+        height: auto;
+        width: 100vw;
+    }
+}
