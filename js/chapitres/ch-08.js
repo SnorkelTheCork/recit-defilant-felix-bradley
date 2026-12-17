@@ -241,6 +241,7 @@ export function animate(section, chapter) {
       pin: true,
       scrub: 1,
       markers: false,
+      pinSpacing: true
     },
   })
   .to(".fin_p01", {opacity: 0})

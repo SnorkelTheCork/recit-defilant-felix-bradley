@@ -156,3 +156,30 @@
     height: 100vh;
     z-index: 0;
 }
+
+@media screen and (max-width: 600px) {
+    .ch04-p1 {
+        height: auto;
+        width: 100vw;
+    }
+
+    .ch04-p2 {
+        height: auto;
+        width: 100vw;
+    }
+
+    .ch04-p3 {
+        height: auto;
+        width: 100vw;
+    }
+
+    .ch04-p4 {
+        height: auto;
+        width: 100vw;
+    }
+
+    .ch04-p5 {
+        height: auto;
+        width: 100vw;
+    }
+}
