@@ -31,6 +31,7 @@ p {
 
 .chapitres-nav {
   background-image: url("../assets/images/Menu.webp");
+  opacity: 0.75;
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
