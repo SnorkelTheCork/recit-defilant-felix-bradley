@@ -13,7 +13,32 @@
     align-items: center;
 }
 
+.emblem {
+    position: relative;
+    display: inline-block;
+}
+
 .ring {
+    display: block;
     width: 90vw;
     height: 100%;
+    z-index: 0;
+}
+
+.emblem svg {
+    position: absolute;
+    width: 17vw;
+    height: auto;
+    top: 45.2%;
+    left: 42.5%;
+    transform: rotate(165deg);
+    z-index: 1;
+  overflow: visible;
+
+  /* Prends la valeur la plus petite du 50% du viewport, soit verticalement ou horizontalement*/
+  margin: 0 auto;
+}
+
+#lanternSvg {
+  visibility: hidden;
 }

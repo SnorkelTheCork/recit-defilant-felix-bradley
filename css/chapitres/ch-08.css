@@ -34,10 +34,59 @@ p {
     width: 40vw;
     height: 35%;
     align-self: center;
+    z-index: 0;
 }
 
 .gl_hal {
     transform: translateX(-20px);
+}
+
+.hal {
+    z-index: 1;
+}
+
+.john {
+    z-index: 1;
+}
+
+.guy {
+    z-index: 1;
+}
+
+.kyle {
+    z-index: 1;
+}
+
+.alan {
+    z-index: 1;
+}
+
+.jessica {
+    z-index: 1;
+}
+
+.simon {
+    z-index: 1;
+}
+
+.jo {
+    z-index: 1;
+}
+
+.kilowog {
+    z-index: 1;
+}
+
+.mogo {
+    z-index: 1;
+}
+
+.arisia {
+    z-index: 1;
+}
+
+.bdg {
+    z-index: 1;
 }
 
 .gl_john {
@@ -72,4 +121,13 @@ p {
 .team {
     width: 100%;
     height: 100%;
+}
+
+.fin {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #000;
+    color: #fff;
+    width: 100%;
 }
