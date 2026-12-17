@@ -61,11 +61,13 @@ export function createMedia(chapter) {
             <img class="bdg" src="assets/images/ch-08/bdg.webp" alt="">
           </div>
         </div>
-        <p>Peut-être qu’un jour, tu feras partie de leur nombre, à condition que tu puisses répondre à une seule question...</p>
-        <div class="gl_team">
-          <img class="team" src="assets/images/ch-08/gl_jl.webp" alt="Image du <<Justice League>>">
+        <div class="fin">
+          <p>Peut-être qu’un jour, tu feras partie de leur nombre, à condition que tu puisses répondre à une seule question...</p>
+          <div class="gl_team">
+            <img class="team" src="assets/images/ch-08/gl_jl.webp" alt="Image du <<Justice League>>">
+          </div>
+          <p>...As-tu peur?</p>
         </div>
-        <p>...As-tu peur ?</p>
       </div>
   `;
 }
@@ -84,6 +86,150 @@ export function animate(section, chapter) {
       trigger: ".team",
       start: "top 40%",
       markers: false
+    },
+  })
+
+  gsap.from(".gauche01", {
+    x: -250,
+    opacity: 0,
+    duration: 0.5,
+    scrollTrigger: {
+      trigger: ".gauche01",
+      start: "top 75%",
+      markers: false,
+      scrub: 1,
+    },
+  })
+
+  gsap.from(".gauche02", {
+    x: -250,
+    opacity: 0,
+    duration: 0.5,
+    scrollTrigger: {
+      trigger: ".gauche02",
+      start: "top 75%",
+      markers: false,
+      scrub: 1,
+    },
+  })
+
+  gsap.from(".gauche03", {
+    x: -250,
+    opacity: 0,
+    duration: 0.5,
+    scrollTrigger: {
+      trigger: ".gauche03",
+      start: "top 75%",
+      markers: false,
+      scrub: 1,
+    },
+  })
+
+  gsap.from(".gauche04", {
+    x: -250,
+    opacity: 0,
+    duration: 0.5,
+    scrollTrigger: {
+      trigger: ".gauche04",
+      start: "top 75%",
+      markers: false,
+      scrub: 1,
+    },
+  })
+
+  gsap.from(".gauche05", {
+    x: -250,
+    opacity: 0,
+    duration: 0.5,
+    scrollTrigger: {
+      trigger: ".gauche05",
+      start: "top 75%",
+      markers: false,
+      scrub: 1,
+    },
+  })
+
+  gsap.from(".gauche06", {
+    x: -250,
+    opacity: 0,
+    duration: 0.5,
+    scrollTrigger: {
+      trigger: ".gauche06",
+      start: "top 75%",
+      markers: false,
+      scrub: 1,
+    },
+  })
+
+  gsap.from(".droit01", {
+    x: 250,
+    opacity: 0,
+    duration: 0.5,
+    scrollTrigger: {
+      trigger: ".droit01",
+      start: "top 75%",
+      markers: false,
+      scrub: 1,
+    },
+  })
+
+  gsap.from(".droit02", {
+    x: 250,
+    opacity: 0,
+    duration: 0.5,
+    scrollTrigger: {
+      trigger: ".droit02",
+      start: "top 75%",
+      markers: false,
+      scrub: 1,
+    },
+  })
+
+  gsap.from(".droit03", {
+    x: 250,
+    opacity: 0,
+    duration: 0.5,
+    scrollTrigger: {
+      trigger: ".droit03",
+      start: "top 75%",
+      markers: false,
+      scrub: 1,
+    },
+  })
+
+  gsap.from(".droit04", {
+    x: 250,
+    opacity: 0,
+    duration: 0.5,
+    scrollTrigger: {
+      trigger: ".droit04",
+      start: "top 75%",
+      markers: false,
+      scrub: 1,
+    },
+  })
+
+  gsap.from(".droit05", {
+    x: 250,
+    opacity: 0,
+    duration: 0.5,
+    scrollTrigger: {
+      trigger: ".droit05",
+      start: "top 75%",
+      markers: false,
+      scrub: 1,
+    },
+  })
+
+  gsap.from(".droit06", {
+    x: 250,
+    opacity: 0,
+    duration: 0.5,
+    scrollTrigger: {
+      trigger: ".droit06",
+      start: "top 75%",
+      markers: false,
+      scrub: 1,
     },
   })
 }
