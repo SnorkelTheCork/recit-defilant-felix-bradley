@@ -41,19 +41,27 @@
 }
 
 .panel_4__6 {
-    width: 100%;
+    width: 20vw;
+    margin-top: 0;
+    margin-bottom: 300px;
 }
 
 .panel_4__7 {
-    width: 100%;
+    width: 20vw;
+    margin-top: 100px;
+    margin-bottom: 200px;
 }
 
 .panel_4__8 {
-    width: 100%;
+    width: 20vw;
+    margin-top: 200px;
+    margin-bottom: 100px;
 }
 
 .panel_4__9 {
-    width: 100%;
+    width: 20vw;
+    margin-top: 300px;
+    margin-bottom: 0;
 }
 
 .ch04-p3 {
@@ -108,6 +116,7 @@
 .ch04-p4__1 {
     display: flex;
     justify-content: space-around;
+    gap: 5vw;
 }
 
 .panel_4__17 {

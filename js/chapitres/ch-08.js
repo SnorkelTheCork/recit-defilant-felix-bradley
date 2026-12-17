@@ -62,11 +62,11 @@ export function createMedia(chapter) {
           </div>
         </div>
         <div class="fin">
-          <p>Peut-être qu’un jour, tu feras partie de leur nombre, à condition que tu puisses répondre à une seule question...</p>
-          <div class="gl_team">
-            <img class="team" src="assets/images/ch-08/gl_jl.webp" alt="Image du <<Justice League>>">
+          <p class="fin_p01">Peut-être qu’un jour, tu feras partie de leur nombre, à condition que tu puisses répondre à une seule question...</p>
+          <div class="jl_team">
+            <img class="jl" src="assets/images/ch-08/gl_jl.webp" alt="Image du <<Justice League>>">
           </div>
-          <p>...As-tu peur?</p>
+          <p class="fin_p02">...As-tu peur?</p>
         </div>
       </div>
   `;
@@ -232,4 +232,18 @@ export function animate(section, chapter) {
       scrub: 1,
     },
   })
+
+  gsap.timeline({
+    scrollTrigger: {
+      trigger: ".fin",
+      start: "top top",
+      end: "+=450%",
+      pin: true,
+      scrub: 1,
+      markers: false,
+    },
+  })
+  .to(".fin_p01", {opacity: 0})
+  .to(".jl", {opacity: 1})
+  .to(".fin_p02", {opacity: 1});
 }
